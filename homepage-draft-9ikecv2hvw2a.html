@@ -27,80 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <style>
-/* === SECTIONED FOOTER ===
-   The homepage footer had grown into one centred run of twenty-odd links. This
-   version splits it into the same groups as the services section, with contact
-   details on the left and the copyright and privacy button on their own line
-   underneath. Scoped to .site-footer so the plain footers elsewhere don't move
-   until they're switched over. */
-.site-footer { text-align: left; padding: 64px 0 28px; }
 
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.45fr 1fr 1.15fr 1.05fr 1.1fr;
-  gap: 32px 28px;
-}
-
-.footer-brand .brand { font-size: 19px; }
-.footer-tagline {
-  margin: 14px 0 18px;
-  font-family: 'Playfair Display', Georgia, serif;
-  font-style: italic;
-  font-size: 15px;
-  line-height: 1.45;
-  color: var(--ink-soft);
-  max-width: 240px;
-}
-
-.footer-heading {
-  margin: 0 0 12px;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
-}
-.footer-col ul + .footer-heading { margin-top: 24px; }
-
-.footer-col ul,
-.footer-contact {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: 9px;
-  font-size: 13.5px;
-  line-height: 1.35;
-}
-.footer-col a,
-.footer-contact a { color: var(--ink-soft); }
-.footer-col a:hover,
-.footer-contact a:hover { color: var(--accent); }
-.footer-contact a { display: inline-flex; align-items: center; gap: 7px; }
-.footer-contact .ill { opacity: 0.75; }
-
-.footer-bottom {
-  margin-top: 44px;
-  padding-top: 20px;
-  border-top: 1px solid var(--rule);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 24px;
-  flex-wrap: wrap;
-  font-size: 12.5px;
-}
-.site-footer .privacy-btn { position: static; transform: none; }
-
-@media (max-width: 900px) {
-  .footer-grid { grid-template-columns: repeat(2, 1fr); }
-  .footer-brand { grid-column: 1 / -1; }
-}
-/* The dark-mode toggle is fixed to the bottom-right corner, so on a phone the
-   privacy button moves under the copyright line to stay clear of it. */
-@media (max-width: 600px) {
-  .footer-bottom { flex-direction: column; align-items: flex-start; }
-}
   </style>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -133,7 +60,7 @@
   <div class="container hero-inner">
     <svg class="hero-art" viewBox="0 0 148 164" aria-hidden="true"><use href="#wr-art-book"></use></svg>
     <h1>Every word deserves a <span class="accent">second pair of eyes.</span></h1>
-    <p class="tagline">Mostly proofreading, copyediting and developmental editing, on novels and memoirs and applications and most things in between. It's just me, in the UK, and I work with people anywhere.</p>
+    <p class="tagline">Proofreading, copyediting and developmental editing, on novels and memoirs and applications and most things in between. It's just me, in the UK, and I work with people anywhere.</p>
     <p class="tagline sub">Editing services start with a free sample edit, and everything else starts with free, honest advice &ndash; you never pay to find out what you need.</p>
     <div class="hero-cta">
       <a href="#contact" class="btn primary">Get a free sample</a>
@@ -164,7 +91,7 @@
   <div class="container">
     <div class="section-mark reveal"><svg class="ill ill-mark" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-books"></use></svg></div>
     <div class="section-title reveal"><h2>Editing &amp; writing services</h2></div>
-    <p class="services-intro reveal">Prices are flat, and agreed before I start. The edit comes back in tracked changes, and there's a free sample wherever one makes sense, so open a service up for the details.</p>
+    <p class="services-intro reveal">The prices are all flat, and we'll agree yours together before I start. The edit comes back in tracked changes, and there's a free sample wherever one makes sense, so have a nosy through and open up anything that sounds like you.</p>
     <p class="services-order reveal">Most people aren't sure which edit they need, which is fair, since the names don't help much. Roughly, it's developmental on an early draft, copyediting once the structure's settled, and proofreading last thing before it's published, and a copyedit has a proofread in it while a developmental edit doesn't have either. <a href="proofreading-vs-copyediting.html">The three compared, with the same paragraph edited three ways &rarr;</a></p>
 
     <div class="service-group reveal">
@@ -185,7 +112,7 @@
               <li>Running heads and footers, against each other</li>
               <li>Line breaks and hyphens last</li>
             </ul>
-            <p>And if it hasn't been copyedited yet I'll probably tell you a proofread isn't enough on its own, which I'd rather do than take your money.</p>
+            <p>And if it hasn't been copyedited yet I'll probably tell you a proofread isn't enough on its own, because I'd feel bad taking your money for it.</p>
             <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free sample: your first 1,000 words I'll proofread for free, no strings attached.</p>
           </div>
         </details>
@@ -219,7 +146,7 @@
               <li>Subplots, chapter order, and what each scene's for</li>
             </ul>
             <p>You get a report at the end and notes in the margins, and questions after that are free. And there's no copyediting or proofreading in it, because I'd only be tidying sentences you might well cut, which seems a waste of your money.</p>
-            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free: I'll read your synopsis and tell you whether it's ready, for nothing.</p>
+            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free: send your synopsis over and I'll read it and let you know whether it's ready, no charge.</p>
           </div>
         </details>
 
@@ -291,7 +218,7 @@
 
     <div class="service-group reveal">
       <h3 class="group-label"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-mortarboard"></use></svg>Academic</h3>
-      <p class="group-note">For researchers and students. Editing and coaching, yes, but I won't write it for you, because then it isn't your work any more.</p>
+      <p class="group-note">For researchers and students. I'll happily edit it and coach you through it, but I can't write it for you, because then it isn't your work any more.</p>
       <div class="services-list">
 
         <details class="service-item">
@@ -305,7 +232,7 @@
               <li>Letters back to reviewers, if you need one</li>
               <li>Confidential as standard, embargoes included</li>
             </ul>
-            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free sample: your abstract and first 500 words, edited for nothing.</p>
+            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free sample: send over your abstract and first 500 words, and the edit's on me.</p>
             <p><a href="journal-english-editing.html">More on language editing for journal submission &rarr;</a></p>
           </div>
         </details>
@@ -344,7 +271,7 @@
               <li>Nothing in it you couldn't talk about at interview</li>
             </ul>
             <p><a href="ucas-personal-statement.html">More on UCAS personal statement help &rarr;</a> &middot; <a href="medicine-personal-statement.html">Medicine &amp; dentistry statements &rarr;</a></p>
-            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free assessment: your draft, however rough, and I'll tell you what it needs. If there isn't one yet, I'll send you some questions to get it going.</p>
+            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free assessment: send me your draft, however rough, and I'll tell you what it needs. If there isn't one yet, don't worry, I'll send you some questions to get it going.</p>
           </div>
         </details>
 
@@ -360,7 +287,7 @@
               <li>Up to two more drafts after the first one</li>
             </ul>
             <p><a href="cv-writing-career-change.html">More on CVs for career changers &rarr;</a></p>
-            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free assessment: send your current CV and I'll tell you honestly what I'd change first.</p>
+            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free assessment: send me your current CV and I'll tell you honestly what I'd change first, and what I'd leave well alone.</p>
           </div>
         </details>
 
@@ -377,7 +304,7 @@
               <li>Notes in the margin last</li>
             </ul>
             <p>And you get a plain-text copy as well, because some of the online forms make a mess of anything else.</p>
-            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free review: send your draft with the advert, and I'll tell you where it's losing them.</p>
+            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free review: send me the advert along with your draft, and I'll go through it and point out where I think it's losing them.</p>
             <p>£30 for the letter. With a CV rewrite it's £95, and £140 with LinkedIn as well. <a href="cover-letter-writing.html">More on cover letters and supporting statements &rarr;</a></p>
           </div>
         </details>
@@ -404,7 +331,7 @@
               <li>Your own drafts, edited, for less</li>
             </ul>
             <p><a href="grant-writing-charities.html">More on grant writing for small charities &rarr;</a></p>
-            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free first: the fund's name and a line about the project, and I'll say whether it's worth a go.</p>
+            <p class="sample-note"><svg class="ill ill-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg>Free first: tell me the fund and a bit about the project, and I'll have a look and say whether I think it's worth a go.</p>
           </div>
         </details>
 
@@ -480,11 +407,11 @@
       </li>
       <li>
         <h3>The edit</h3>
-        <p>Tracked changes, with my questions in the margin and a style sheet if the job needs one</p>
+        <p>Tracked changes, with my questions in the margin, a style sheet if the job needs one, and as long as you need to go through it all</p>
       </li>
       <li>
         <h3>Aftercare</h3>
-        <p>Questions afterwards, free, and answered by me</p>
+        <p>Ask me anything you like about it afterwards, and I won't charge you for it</p>
       </li>
     </ol>
     <!-- testimonial: demarku-style, demarku-dialogue -->
@@ -568,7 +495,7 @@
       <a class="niche-card" href="ebook-formatting-kdp.html">
         <svg class="ill ill-md card-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-device"></use></svg>
         <h3>Authors publishing on KDP</h3>
-        <p>Files that go up first time, and a look at why, if one didn't.</p>
+        <p>Files that go up first time, and if yours didn't, I'll find out why.</p>
       </a>
 
       <a class="niche-card" href="book-blurb-writing.html">
@@ -640,7 +567,7 @@
       <a class="niche-card" href="eulogy-writing.html">
         <svg class="ill ill-md card-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-candle"></use></svg>
         <h3>Anyone writing a eulogy</h3>
-        <p>It's nearly always short notice, and it only takes one phone call.</p>
+        <p>I'm sorry you're having to. It only takes one phone call to start.</p>
       </a>
 
       <a class="niche-card" href="proofreading-vs-copyediting.html">
@@ -652,7 +579,7 @@
       <a class="niche-card" href="pricing.html">
         <svg class="ill ill-md card-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-coins"></use></svg>
         <h3>Anyone who just wants the price</h3>
-        <p>Every price, and a calculator for your word count.</p>
+        <p>Every price, and a calculator that does the sums.</p>
       </a>
 
     </div>
@@ -738,7 +665,7 @@
       <details class="faq-item">
         <summary><h3 class="faq-q">Where are you based, and can you work with clients outside the UK?</h3><svg class="faq-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
         <div class="faq-a">
-          <p>I'm in the UK, and yes, happily. There's no reason we'd ever need to meet, since it's all email and shared files anyway, with the odd call, and invoices are in pounds sterling.</p>
+          <p>I'm in the UK, and yes, happily. It's all email and shared files anyway, so it makes no difference to me where you are, and I'm up for a call as well if you'd like one, and invoices are in pounds sterling.</p>
           <p>If we're twelve hours apart I'll tell you when you're likely to hear back, rather than leave you refreshing your inbox at midnight.</p>
         </div>
       </details>
@@ -751,7 +678,7 @@
   <div class="container contact-inner">
     <div class="section-mark reveal"><svg class="ill ill-mark" viewBox="0 0 24 24" aria-hidden="true"><use href="#wr-envelope"></use></svg></div>
     <div class="section-title reveal"><h2>Get in touch</h2></div>
-    <p class="reveal">Tell me a bit about what you're working on, and if you'd like the free sample or the assessment, attach whatever you've got, however rough. I usually reply within one working day, and it'll be me replying, since there isn't anyone else.</p>
+    <p class="reveal">I'd love to hear what you're working on, so tell me a bit about it, however early on it is, and if you'd like the free sample or the assessment, send whatever you've got. I usually reply within one working day, and it'll be me replying, since there isn't anyone else.</p>
     <div class="contact-buttons reveal">
       <a href="mailto:writeasrainuk@gmail.com" class="btn primary">Email Me</a>
       <a href="tel:+447921835288" class="btn">Call 07921 835288</a>
@@ -800,7 +727,7 @@
       </div>
       <button type="submit" class="btn primary">Send message</button>
       <p class="form-status" role="status" aria-live="polite"></p>
-      <p class="form-note">The form can't take files, so email them to me, or put a Google Drive or WeTransfer link in your message.</p>
+      <p class="form-note">The form can't take files, I'm afraid, but by all means email them over to me, or pop a Google Drive or WeTransfer link in your message.</p>
     </form>
   </div>
 </section>
@@ -825,7 +752,7 @@
           <li><a href="pricing.html">Prices &amp; calculator</a></li>
           <li><a href="proofreading-vs-copyediting.html">Which edit do I need?</a></li>
           <li><a href="#contact">Get a free sample</a></li>
-          <li><a href="#about">About Quinn</a></li>
+          <li><a href="#about">About me</a></li>
         </ul>
       </div>
       <div class="footer-col">
