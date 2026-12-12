@@ -435,13 +435,13 @@
 
       if (!note) return;
       if (!valid) {
-        note.textContent = 'Put a word count in and the three prices work themselves out.';
+        note.textContent = 'Put your word count in and I\'ll show you all three prices.';
       } else if (extra === 0) {
-        note.textContent = 'Under 60,000 words, so all three sit at the base price. Nothing is added on.';
+        note.textContent = 'That\'s under 60,000 words, so you\'d just pay the base price.';
       } else {
         note.textContent = words.toLocaleString('en-GB') + ' words is 60,000 plus ' + extra +
-          ' more thousand, and only that second part is charged per 1,000. Part-thousands round up, ' +
-          'so the quote you get will match this number or come in under it.';
+          ' more thousand, and you only pay by the thousand for that second part. I\'ve rounded ' +
+          'part-thousands up, so your quote will either match this or be a bit less.';
       }
     }
 
