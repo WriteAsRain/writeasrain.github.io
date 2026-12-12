@@ -6,17 +6,17 @@ the HTML.
 ## Caption
 
 ```
-Your CV describes the job you had. You're applying for a different one, and you're asking a stranger to do the translation.
+Your CV's about the job you had, and you're sending it to somebody who's hiring for a completely different one.
 
-They won't. Not because they're lazy – because they have ninety of these and six minutes, and the ones that already read as "this person can do the job" go in the other pile.
+I don't think they're being lazy when they pass on it. They've got ninety of these to get through, and they haven't got time to stop and work out what running a restaurant's got to do with operations, so they go for the person who's already spelt it out.
 
-Changing field is the hardest CV problem there is. The experience is genuinely relevant and it's written in the vocabulary of the wrong industry. Twelve years managing a restaurant is budget ownership, rota planning under constraint, supplier negotiation, and staff retention – but only if somebody says so, in the words the new sector uses.
+It's a shame, because it's usually all in there. If you've managed a restaurant for twelve years then you've looked after a budget, and done the rotas with two people off sick, and haggled with suppliers, and somehow hung on to your staff in a trade where everybody leaves. That's the right experience. It's just got the wrong words on it.
 
-What I do: rebuild it around the role you want, achievement-led rather than duty-led, and formatted so the software screening it first can actually read the thing. Plenty of good CVs are rejected by a parser before a human sees them, which is a stupid way to lose a job.
+So I'd rewrite it around the job you're going for, with the things you achieved near the top and a lot less about what you were responsible for. I'd lay it out so that the software can read it, too, because if it can't then you might never come up when they search, and I think that's a stupid way to lose a job.
 
-A CV rewrite on its own, or with your LinkedIn rewritten to tell the same story. Tailored cover letters and NHS supporting statements as well, and they cost less alongside a CV than on their own.
+You can have the CV by itself, or I can do your LinkedIn at the same time so that the two of them agree with each other. I write cover letters and NHS supporting statements as well, and those cost less if you're having the CV done.
 
-Send me the CV you've got. I'll tell you what's stopping it, free.
+If you'd like to know what's holding yours back, let me have a look at it. That's free, and I won't just tell you to make it "more dynamic".
 
 writeasrainuk@gmail.com
 ```
@@ -25,16 +25,22 @@ writeasrainuk@gmail.com
 
 `https://writeasrain.github.io/ig_cv` → `cv-writing-career-change.html`, campaign `cv`.
 
-## First comment
+## Comments
 
-Paste all of this as one comment under the post. The link isn't clickable in a
-comment – nothing on Instagram is except the bio and Story stickers – but it's
-short enough to copy by hand, and "or link in bio" catches everyone who won't
-bother.
+Two comments, posted in this order, the same as posts 1 to 3. Pin the first so
+the link stays at the top under the post. The link isn't clickable in a comment
+– nothing on Instagram is except the bio and Story stickers – but it's short
+enough to copy by hand, and "or link in bio" catches everyone who won't bother.
+
+### First comment, pinned
 
 ```
 https://writeasrain.github.io/ig_cv or link in bio!
+```
 
+### Second comment
+
+```
 #CVWriting #CVTips #CareerChange #JobSearch #JobHunting #JobSeekers #Resume #ResumeWriting #CoverLetter #LinkedInTips #LinkedInProfile #CareerAdvice #CareerCoach #InterviewTips #UKJobs #NHSJobs #JobApplication #CareerDevelopment #Recruitment #NewJob #CareerGoals #JobHunt #CVHelp #CareerBreak
 ```
 

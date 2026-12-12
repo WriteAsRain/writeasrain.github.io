@@ -9,17 +9,17 @@ at the foot of this file.
 ## Caption
 
 ```
-You've got the stories. Everyone has the stories. Getting them into five minutes you can stand up and deliver is a completely different skill, and it's the one nobody has.
+I expect you've already got the stories. Getting them into five minutes that you can say out loud is the horrible bit.
 
-The two things that go wrong are always the same. It runs to eleven minutes, and nobody in the room will tell you until afterwards. Or it's written to be read rather than said, so it's fine on paper and impossible in your mouth at a lectern next to a microphone that squeals.
+If it were me I'd be worried that it was going to last for eleven minutes and nobody would tell me until the next day. Or I'd have written something that looked lovely on my laptop, and then I'd be up at the front with a squealing microphone, halfway through a sentence that no human being could get to the end of.
 
-So it's written from a conversation. You talk, I ask questions, and what comes out is your material in your phrasing rather than a template with the names swapped.
+I'd sooner talk to you than send you a questionnaire, for that reason. You can ramble on about them for as long as you like, and I'll be nosy, and then I'll write the speech out of whatever you've told me so that it comes out sounding like you. You'd be able to tell straight away if I'd used a template, and so would everybody at the wedding.
 
-Timed properly to your slot. Delivery notes in the margin with the pauses marked, because the pause after a good line is what makes it land, and almost everybody rushes it.
+I time it to fit your slot, and I scribble notes in the margin for you, mostly about where to pause. A pause after a good line feels like it goes on for about a fortnight when you're up there, I know, but you've got to leave one or they won't have time to laugh.
 
-Wedding, best man, groom, father of the bride, maid of honour, retirement.
+It might be for the best man, the groom, the father of the bride, or the maid of honour, and I do retirements as well, if somebody's finally escaping.
 
-And the thing people are too embarrassed to ask: yes, plenty of confident people get one written. Being able to run a meeting is not the same as standing up in front of everyone you have ever met, holding a piece of paper, while somebody's nan films it.
+You might feel a bit embarrassed about asking, and I wish you wouldn't. I'd guess that plenty of the good ones you've heard had some help. You can chair meetings all day long and it still doesn't get you ready for standing up in front of everybody you've ever met while somebody's nan films it.
 
 writeasrainuk@gmail.com
 ```
@@ -29,16 +29,22 @@ writeasrainuk@gmail.com
 `https://writeasrain.github.io/ig_speeches` → `wedding-speech-writer.html`,
 campaign `speeches`.
 
-## First comment
+## Comments
 
-Paste all of this as one comment under the post. The link isn't clickable in a
-comment – nothing on Instagram is except the bio and Story stickers – but it's
-short enough to copy by hand, and "or link in bio" catches everyone who won't
-bother.
+Two comments, posted in this order, the same as posts 1 to 3. Pin the first so
+the link stays at the top under the post. The link isn't clickable in a comment
+– nothing on Instagram is except the bio and Story stickers – but it's short
+enough to copy by hand, and "or link in bio" catches everyone who won't bother.
+
+### First comment, pinned
 
 ```
 https://writeasrain.github.io/ig_speeches or link in bio!
+```
 
+### Second comment
+
+```
 #WeddingSpeech #BestManSpeech #GroomSpeech #FatherOfTheBride #MaidOfHonour #SpeechWriter #SpeechWriting #WeddingUK #WeddingPlanning #WeddingIdeas #WeddingDay #BestMan #Groomsmen #Bridesmaids #WeddingTips #PublicSpeaking #WeddingPrep #EngagedCouple #WeddingInspo #UKWedding #WeddingSeason #RetirementSpeech #WeddingHelp #Toast
 ```
 

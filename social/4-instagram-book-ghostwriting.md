@@ -6,15 +6,15 @@ the HTML.
 ## Caption
 
 ```
-Most people who want to write a book never will. Not because the story isn't there – it usually is, and it's usually better than they think – but because sitting down to 90,000 words is a different skill from having lived them.
+You've been telling people you'll write a book for about ten years now, and I'd put money on the story being good enough.
 
-So we talk instead. I record the conversations, and I write the book from them, chapter by chapter, in your voice rather than mine.
+I don't think it's laziness, either. It's 90,000 words, and you've got to sit there on your own and do all of them, and that's got very little to do with how interesting your life's been.
 
-Memoirs for publication. Family life stories that never go on sale, printed for people who share your surname. Business and expertise books. Novel collaborations, quoted separately.
+You could always let me do that part. We'd sit and talk, and I'd record it, and I'd go off and write it up one chapter at a time with your voice in my ears so that it sounds like you telling it. I do memoirs and business books that way, and novels if you'd like somebody to work on one with (those I have to quote for separately). You might not want yours in a shop at all, and I'm very happy to write something that's only for the dozen people who've got your surname.
 
-How it works. It starts with a chapter plan and one real chapter, written from a first interview, so you can hear the voice before committing to a whole book. What that costs comes off the total. From there it's priced by length, and paid in four stages rather than up front.
+I know it's a lot to agree to, so you don't agree to all of it. I'd interview you once and then write you a chapter plan and a real chapter, and you can take that away and decide if you like the sound of yourself. If you carry on, whatever you paid for it comes off the total. The price of the rest depends on how long the book is, and you'd pay it in four stages.
 
-You own the manuscript and the copyright. I take no royalties, no rights, and no credit unless you'd like me to have some. If you'd rather nobody knew you didn't type it, nobody will.
+It's your book when it's finished, too. The manuscript's yours, and so is the copyright, and I don't take any royalties or any rights. I only get a credit if you'd like me to have one, and if you'd rather nobody knew that you didn't type it yourself, I promise I won't be the one who tells them.
 
 writeasrainuk@gmail.com
 ```
@@ -24,16 +24,22 @@ writeasrainuk@gmail.com
 `https://writeasrain.github.io/ig_ghostwriting` → `book-ghostwriting.html`,
 campaign `ghostwriting`.
 
-## First comment
+## Comments
 
-Paste all of this as one comment under the post. The link isn't clickable in a
-comment – nothing on Instagram is except the bio and Story stickers – but it's
-short enough to copy by hand, and "or link in bio" catches everyone who won't
-bother.
+Two comments, posted in this order, the same as posts 1 to 3. Pin the first so
+the link stays at the top under the post. The link isn't clickable in a comment
+– nothing on Instagram is except the bio and Story stickers – but it's short
+enough to copy by hand, and "or link in bio" catches everyone who won't bother.
+
+### First comment, pinned
 
 ```
 https://writeasrain.github.io/ig_ghostwriting or link in bio!
+```
 
+### Second comment
+
+```
 #Ghostwriter #Ghostwriting #GhostwriterForHire #MemoirWriting #Memoir #LifeStory #FamilyHistory #Autobiography #NonFiction #BusinessBook #WriteABook #BookCoach #AuthorsOfInstagram #WritingCommunity #AmWriting #SelfPublishing #IndiePublishing #UKWriter #UKAuthors #WritingUK #LegacyProject #BookWriting #Storytelling #YourStory
 ```
 

@@ -6,19 +6,19 @@ the HTML.
 ## Caption
 
 ```
-The worst edit a genre novel can get is a careful one from somebody who doesn't read it.
+There's nothing worse for a romance or a thriller than a very careful editor who's never read one.
 
-You get back a manuscript where the conventions have been treated as errors. The romance beat structure "flattened for pace". The invented names quietly regularised. A clue moved because it looked like a repetition, which it was, because it was a clue.
+They mean well, and that's the awful part. They'll see a moment that every romance reader's been waiting for and take it out because it slows things down. They'll tidy up all the names you spent a month inventing. They'll notice you've mentioned the same umbrella twice and get rid of one of them, and it was a clue.
 
-Three things I do differently, one per genre.
+I do read them, so this is what I'd do with yours.
 
-Romance. A series bible, so book six still matches book one: names, timelines, family trees, and where you set the heat level. Yours stays exactly where you put it. I'm editing the book you wrote.
+If it's a romance you'd get a series bible, with the names, the timelines, and who's whose cousin, and then book six still agrees with book one. The heat level goes in there as well, and it stays exactly where you put it, because it's your book and I'm only editing it.
 
-Crime and thriller. A clue timeline, tracking what the reader knows and when, so you can prove the reveal is fair rather than hope it is. UK procedure checked against UK procedure, not against American television.
+With crime and thrillers I keep a timeline of the clues, and what the reader knows by when, so at the end you can see for yourself if the reveal's fair. I'll check the police procedure against what the British police do, too. Most of us learned ours from American telly.
 
-Fantasy and sci-fi. A glossary built from your own text, so your spellings and your invented words become the standard I hold the manuscript to. Long books priced openly by the 1,000 words, because they're long and pretending otherwise helps nobody.
+For fantasy and sci-fi I make a glossary out of your own words, and after that your spellings are the ones I check everything against, however many apostrophes there are. I know these tend to be long, so the rate per 1,000 words is up on my website where you can see it.
 
-Free sample edit on your first 1,000 words, whichever of the three you write in.
+Whichever one you write, send me your first 1,000 words and I'll edit them for free, and you can see if I've understood what you're up to.
 
 writeasrainuk@gmail.com
 ```
@@ -28,16 +28,22 @@ writeasrainuk@gmail.com
 `https://writeasrain.github.io/ig_genre_fiction` → `romance-editor.html`,
 campaign `genre_fiction`.
 
-## First comment
+## Comments
 
-Paste all of this as one comment under the post. The link isn't clickable in a
-comment – nothing on Instagram is except the bio and Story stickers – but it's
-short enough to copy by hand, and "or link in bio" catches everyone who won't
-bother.
+Two comments, posted in this order, the same as posts 1 to 3. Pin the first so
+the link stays at the top under the post. The link isn't clickable in a comment
+– nothing on Instagram is except the bio and Story stickers – but it's short
+enough to copy by hand, and "or link in bio" catches everyone who won't bother.
+
+### First comment, pinned
 
 ```
 https://writeasrain.github.io/ig_genre_fiction or link in bio!
+```
 
+### Second comment
+
+```
 #BookEditor #Copyediting #LineEditing #ManuscriptEditing #AmEditing #RomanceBooks #RomanceAuthor #CrimeFiction #ThrillerBooks #FantasyBooks #SciFiBooks #GenreFiction #IndieAuthor #SelfPublishing #WritingCommunity #AmWriting #AuthorsOfInstagram #WritersOfInstagram #UKEditor #UKAuthors #SeriesBible #WorldBuilding #WritingCraft #AmEditingFiction
 ```
 

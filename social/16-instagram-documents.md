@@ -6,15 +6,15 @@ the HTML.
 ## Caption
 
 ```
-Some things need writing and there's nobody to ask. The complaint to the council. The letter to the insurer that has to be firm without being rude. The policy your committee needs by Thursday because a funder asked for one.
+There's a letter you've been meaning to write to the council since about March, and it's still on the back of an envelope.
 
-You don't need an agency for that. You need somebody to take what you've got and hand back something finished.
+I know how it goes. You get as far as "I am writing to", and then you remember how cross you are, and after that it isn't a letter you can send to anybody. I'm not cross with them, so it's a lot easier for me.
 
-Send it however it exists. Handwritten pages, photographs taken on your phone at an angle, a voice note, or a draft you've rewritten six times and now can't see. Back it comes in Word and PDF, ready to send.
+I don't think people know who to ask about this sort of thing. If your boiler breaks then you ring somebody, but if your committee's been told on Monday that it needs a policy by Thursday, or your insurer wants it all in writing, you just sort of sit there looking at each other. So you can ask me, and I'll do your reports as well, and anything personal that you'd sooner not show to a friend.
 
-Letters, reports, policies, and personal documents. Longer or structured pieces are quoted flat, so you know the number before I start, and tidying up your own draft costs less than writing one from nothing.
+Send me what you've got, and I really do mean what you've got. You can take a photo of your handwriting and I'll squint at it, and I don't mind listening to a voice note with the kettle going. If it's a draft that you've rewritten six times and gone off completely then that's even better, because it costs less when I'm only putting it straight. You'll have it back in Word and as a PDF, and if it's a big one I'll tell you the price of the whole thing before I start.
 
-Two things worth saying. A letter written to a job advert is a cover letter and it's priced as one – I'll tell you that rather than quietly charging you twice. And if what you actually need is a form filled in that anyone could fill in, I'll say so, because paying me for that would be a waste of your money.
+I might say you don't need me, by the way. I'm not going to charge you for filling in a form that anybody could fill in, and a letter for a job is really a cover letter, so you'd only be paying me for one of those.
 
 writeasrainuk@gmail.com
 ```
@@ -24,16 +24,22 @@ writeasrainuk@gmail.com
 `https://writeasrain.github.io/ig_documents` → `document-writing-service.html`,
 campaign `documents`.
 
-## First comment
+## Comments
 
-Paste all of this as one comment under the post. The link isn't clickable in a
-comment – nothing on Instagram is except the bio and Story stickers – but it's
-short enough to copy by hand, and "or link in bio" catches everyone who won't
-bother.
+Two comments, posted in this order, the same as posts 1 to 3. Pin the first so
+the link stays at the top under the post. The link isn't clickable in a comment
+– nothing on Instagram is except the bio and Story stickers – but it's short
+enough to copy by hand, and "or link in bio" catches everyone who won't bother.
+
+### First comment, pinned
 
 ```
 https://writeasrain.github.io/ig_documents or link in bio!
+```
 
+### Second comment
+
+```
 #WritingServices #LetterWriting #Copywriting #SmallBusinessUK #BusinessSupport #AdminSupport #VirtualAssistant #PolicyWriting #Charity #CommunityGroup #Trustees #Freelance #WritingHelp #ProfessionalWriting #DocumentWriting #ReportWriting #UKWriter #WritingUK #SmallBusiness #BusinessAdmin #FormalLetter #ComplaintLetter #WritingSupport #Paperwork
 ```
 
@@ -45,9 +51,9 @@ that a new account can actually surface in them.
 
 ## Notes
 
-- The three opening examples are chosen to be recognisable rather than
+- The letter to the council is chosen to be recognisable rather than
   impressive. This service sells on relief, not craft.
-- The closing paragraph turns work away twice in four lines. That's deliberate:
+- The closing paragraph turns work away twice in two sentences. That's deliberate:
   this is the cheapest service on the site and the one where over-selling would
   cost the most trust.
 - Prices checked against pricing.html on 5 August 2026.

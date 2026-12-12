@@ -6,17 +6,15 @@ the HTML.
 ## Caption
 
 ```
-Your university has a proofreading policy. It's a PDF, it's four clicks deep, and almost nobody submitting a thesis has read it.
+Your university's got a proofreading policy, and it's probably four clicks down in a PDF that nobody's mentioned to you.
 
-It matters, because it's the document that decides whether getting help was allowed. Most policies permit proofreading of surface features and prohibit anything that touches argument, structure, or content. Some name what a proofreader may not do, line by line. A few require you to declare that you used one.
+I'd want to see it before I did anything, and I'm a bit surprised by how rarely it comes up when people are selling this. If yours says you can't have a proofreader then I can't help you, and I'd sooner we both found that out before you'd paid me. It'll probably say that you can, so long as I keep to the surface and leave the argument, the structure, and the content to you, and there might be a line near the bottom about declaring it that you'd have been quite cross to find out about afterwards.
 
-So I work to yours. You send me the policy, or I find it, and before anything starts you get in writing what I will and won't change on your thesis.
+So send me the policy, or tell me where you're studying if you can't find it and I'll have a look as well. Then I'll write and tell you what I'm going to change and what I'm not, and you'll have that from me before I start. I'm really only there for the spelling, punctuation, grammar, formatting, and references, and to notice when you've hyphenated something in chapter one and then stopped bothering by chapter seven. Nothing gets added, and if I think I'd have put a sentence differently I'll keep that to myself.
 
-Surface features only. Spelling, punctuation, grammar, consistency, formatting, and reference style. Nothing near your argument, nothing added, nothing rewritten into my voice.
+I track every change I make and you keep the file. I hope nobody ever asks you about it, but if they do, you can just send them that.
 
-You also get a record of every change, tracked, which you keep. If anyone ever asks what help you had, the answer is a file rather than a memory.
-
-Dissertation coaching is a separate thing, priced by the session – structure, argument, and planning, in conversation. Guidance and feedback, never ghostwriting. Your work stays yours in the only sense that matters.
+If you're still stuck on the writing then it's coaching you want, and I do that as a separate thing, by the session. We'd talk through your structure, your argument, and your planning, and I'd give you my opinion on all of it, and then I'm afraid you'd have to go away and write it yourself.
 
 writeasrainuk@gmail.com
 ```
@@ -26,16 +24,22 @@ writeasrainuk@gmail.com
 `https://writeasrain.github.io/ig_thesis` → `phd-thesis-proofreading.html`,
 campaign `thesis`.
 
-## First comment
+## Comments
 
-Paste all of this as one comment under the post. The link isn't clickable in a
-comment – nothing on Instagram is except the bio and Story stickers – but it's
-short enough to copy by hand, and "or link in bio" catches everyone who won't
-bother.
+Two comments, posted in this order, the same as posts 1 to 3. Pin the first so
+the link stays at the top under the post. The link isn't clickable in a comment
+– nothing on Instagram is except the bio and Story stickers – but it's short
+enough to copy by hand, and "or link in bio" catches everyone who won't bother.
+
+### First comment, pinned
 
 ```
 https://writeasrain.github.io/ig_thesis or link in bio!
+```
 
+### Second comment
+
+```
 #PhDLife #PhDChat #ThesisWriting #Dissertation #AcademicWriting #AcademicEditing #Proofreading #ProofreadingServices #PostgradLife #Postgraduate #ResearchStudent #Viva #StudyGram #AcademicTwitter #MastersDegree #PhDStudent #ThesisSubmission #AcademicLife #UniLife #WritingUp #DissertationHelp #UKUniversity #StudentLife #Academia
 ```
 

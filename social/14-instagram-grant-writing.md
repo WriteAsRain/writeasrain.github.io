@@ -6,15 +6,15 @@ the HTML.
 ## Caption
 
 ```
-Small charities lose funding they deserve to charities that write better applications. That's the uncomfortable bit nobody says out loud.
+The best project in the pile doesn't always get the money. Quite often it goes to whoever filled the form in best.
 
-An assessor reads dozens of these. They score against a published framework, question by question, and they can only award marks for what's actually in the box. The most deserving project in the pile still scores nothing on a criterion it never addressed – and the answer was usually in the trustee's head, not on the form.
+I hate that it works like that, but I can see how it happens. Somebody's got dozens of these to read, and a list of criteria to mark them against, and they can only give you marks for what's on the form. If you've missed one of the questions then you get nothing for it, and it's no good that your treasurer could have told them all about it over a cup of tea.
 
-So I write them the way they're marked. Point by point against the funder's own guidance, in their language, with the outcomes evidenced rather than asserted.
+So I'm a bit of a bore about the guidance notes. I read them all, including the appendix, and I go through your bid making sure that every single thing they've asked for has got an answer, in the sort of words they use, with some evidence to back it up.
 
-Before any of that, a free go/no-go verdict. Send me the fund and what you do, and I'll tell you honestly whether you're eligible and competitive. Sometimes the answer is no, and a straight no on a Tuesday is worth more than a polished application that was never going to score.
+Before any of that, though, I'd want to know if it's worth your while. Tell me which fund it is and what you do, and I'll tell you for free if I think you're eligible and if I think you'd have a chance. It might be a no, and I'm sorry if it is, but I'd much sooner you heard it from me on a Tuesday than from them in four months.
 
-Priced per bid. Editing a draft you've written costs less than writing from scratch. Never on commission, because an application written by someone paid only when you win is an application that overclaims.
+I charge a set price for each bid, and it's less if you've got a draft and you'd only like me to edit it. I don't work on commission. If I only got paid when you won, I'd be awfully tempted to promise them things you can't do, and then you'd be the one who had to go and do them.
 
 writeasrainuk@gmail.com
 ```
@@ -24,16 +24,22 @@ writeasrainuk@gmail.com
 `https://writeasrain.github.io/ig_grants` → `grant-writing-charities.html`,
 campaign `grants`.
 
-## First comment
+## Comments
 
-Paste all of this as one comment under the post. The link isn't clickable in a
-comment – nothing on Instagram is except the bio and Story stickers – but it's
-short enough to copy by hand, and "or link in bio" catches everyone who won't
-bother.
+Two comments, posted in this order, the same as posts 1 to 3. Pin the first so
+the link stays at the top under the post. The link isn't clickable in a comment
+– nothing on Instagram is except the bio and Story stickers – but it's short
+enough to copy by hand, and "or link in bio" catches everyone who won't bother.
+
+### First comment, pinned
 
 ```
 https://writeasrain.github.io/ig_grants or link in bio!
+```
 
+### Second comment
+
+```
 #GrantWriting #BidWriting #Fundraising #Charity #CharitySector #ThirdSector #NonProfit #Trustees #FundingBids #SocialEnterprise #CommunityGroup #VCSE #Tenders #NationalLottery #GrantFunding #CharityFundraising #SmallCharity #FundraisingIdeas #GrantApplication #Funding #CommunityFunding #VoluntarySector #UKCharity #CharityWork
 ```
 

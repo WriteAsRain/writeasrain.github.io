@@ -6,15 +6,15 @@ the HTML.
 ## Caption
 
 ```
-Your personal statement opens with a quotation about the human condition. Cut it. Everyone's does, and admissions tutors have read it four hundred times since Tuesday.
+If your personal statement starts with a quotation, please take it out. They've read it four hundred times since Tuesday.
 
-What replaces it is harder and much better: something you actually did, and what you made of it.
+I can guess how it got there. You're told to open with something impressive, and you can't think of anything, so you go and find a nice line by somebody who's been dead for two hundred years. The trouble is that they're not the one applying.
 
-That's the whole discipline of a statement. A list of placements proves attendance. Reflection proves you were thinking while you attended, and only one of those is worth a place. Two lines about what surprised you on a ward, or what you got wrong in a lab and what you changed after, will outrun a paragraph of achievements every time.
+I'd open with something small that happened to you. It might be an afternoon on a ward when you'd got completely the wrong idea about a patient, or an experiment that went wrong and what you changed the week after, and you only need a couple of lines as long as you say what you made of it. I think that's where a lot of statements go astray, because there's a whole list of placements, and I get to the end of it knowing where you've been and not very much about you.
 
-I edit and coach your draft. I don't write it for you, and I'd turn down the work if you asked – partly because it's your name on it, and mostly because you have to sit in an interview and defend every sentence to someone whose job is spotting the ones you didn't write.
+I'm happy to edit your draft and talk you through the rest of it. I'm afraid I won't write it for you, and I'd still say no if it was your mum who rang me up. If you get an interview they can ask you about any line they like, and I'd hate you to be sitting there trying to remember what I'd meant by it.
 
-UCAS, Oxbridge, medicine and dentistry, postgraduate, and US college essays. The first look at your draft is free, including the verdict that it's already fine and you should stop redrafting it.
+It doesn't have to be for UCAS, either, because I help with Oxbridge, medicine and dentistry, postgraduate, and US college essays as well. The first look's free, and I might just tell you that it's fine and you should leave the poor thing alone.
 
 writeasrainuk@gmail.com
 ```
@@ -24,16 +24,22 @@ writeasrainuk@gmail.com
 `https://writeasrain.github.io/ig_statements` → `ucas-personal-statement.html`,
 campaign `statements`.
 
-## First comment
+## Comments
 
-Paste all of this as one comment under the post. The link isn't clickable in a
-comment – nothing on Instagram is except the bio and Story stickers – but it's
-short enough to copy by hand, and "or link in bio" catches everyone who won't
-bother.
+Two comments, posted in this order, the same as posts 1 to 3. Pin the first so
+the link stays at the top under the post. The link isn't clickable in a comment
+– nothing on Instagram is except the bio and Story stickers – but it's short
+enough to copy by hand, and "or link in bio" catches everyone who won't bother.
+
+### First comment, pinned
 
 ```
 https://writeasrain.github.io/ig_statements or link in bio!
+```
 
+### Second comment
+
+```
 #PersonalStatement #PersonalStatementHelp #UCAS #UCAS2027 #UniversityApplication #ApplyingToUni #SixthForm #ALevels #StudyGram #MedSchool #MedicineApplication #DentistrySchool #Oxbridge #GraduateSchool #UniAdvice #StudentLife #UCASApplication #UniversityAdmissions #CollegeEssay #ApplicationSeason #AspiringMedic #UKUniversity #Admissions #FutureStudent
 ```
 

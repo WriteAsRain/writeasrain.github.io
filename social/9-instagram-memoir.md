@@ -6,17 +6,13 @@ the HTML.
 ## Caption
 
 ```
-A life is not a plot. That's the whole problem with writing one down.
+Everything in your memoir really happened, and I'm afraid that isn't enough to make anybody keep reading.
 
-Everything in it happened, which feels like it ought to be enough, and isn't. A reader who never met you needs shape: a reason this chapter follows that one, and a thread that isn't simply chronology. The hardest edit on a memoir is usually the one that takes out the year you'd most like to keep.
+I know it feels as though it should be, after all that. The trouble is that I've never met your grandmother, so I need a reason to want to know what she did next, and "and then it was 1987" doesn't quite do it. When I edit a memoir I'm mostly hunting for the thread that runs through it. I can be a bit of a brute about it as well, because there's nearly always a year you'd love to keep that hasn't got anything to do with the rest.
 
-Two different jobs here, priced differently, and people ask for the wrong one all the time.
+I should explain that I do two different jobs here, since it's easy to ask for the wrong one. If you've written it already then I'm your editor, and it costs the same as editing any other book. If you haven't written it, and you'd like to just tell it to me, then I'm your ghostwriter, and that's a lot more because I've got hours of you to listen to and then a whole book to write. Some of those do get published. Mostly, though, they're printed for the family, and I expect they get read a lot more often than anything on the bestseller list.
 
-Editing a memoir you've already written uses the standard manuscript prices, copyediting or developmental depending on what it needs. This is the one you want if the draft exists.
-
-Writing a life story from interviews is ghostwriting, and priced entirely differently. Recorded conversations, transcribed and shaped into a book. Some are published. Most aren't, and are printed for a family who'll read it more often than any novel I've edited.
-
-There's also the question nobody warns you about: what you're allowed to say about people who are still alive. I'll give you a straight answer on that, and it's usually less frightening than you expect.
+You might be worrying about what you can say when half the people in it are still alive. I'm not a solicitor, so I can't give you legal advice, but I can show you which parts a publisher's lawyer would stop at and how you might get round them, and it's usually less frightening than you'd think.
 
 writeasrainuk@gmail.com
 ```
@@ -25,16 +21,22 @@ writeasrainuk@gmail.com
 
 `https://writeasrain.github.io/ig_memoir` → `memoir-life-story.html`, campaign `memoir`.
 
-## First comment
+## Comments
 
-Paste all of this as one comment under the post. The link isn't clickable in a
-comment – nothing on Instagram is except the bio and Story stickers – but it's
-short enough to copy by hand, and "or link in bio" catches everyone who won't
-bother.
+Two comments, posted in this order, the same as posts 1 to 3. Pin the first so
+the link stays at the top under the post. The link isn't clickable in a comment
+– nothing on Instagram is except the bio and Story stickers – but it's short
+enough to copy by hand, and "or link in bio" catches everyone who won't bother.
+
+### First comment, pinned
 
 ```
 https://writeasrain.github.io/ig_memoir or link in bio!
+```
 
+### Second comment
+
+```
 #MemoirWriting #Memoir #LifeStory #FamilyHistory #Autobiography #Genealogy #NonFiction #PersonalEssay #Ghostwriter #Ghostwriting #WritingCommunity #AmWriting #AuthorsOfInstagram #WritersOfInstagram #BookEditor #ManuscriptEditing #AmEditing #UKWriter #UKAuthors #WritingUK #LegacyProject #FamilyStories #WritingYourStory #TrueStory
 ```
 

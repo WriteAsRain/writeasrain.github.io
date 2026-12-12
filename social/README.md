@@ -99,7 +99,8 @@ what trips it.
 - **Captions**: British English, Oxford comma, spaced en dashes rather than em
   dashes, no emoji. Exclamation marks are allowed, sparingly. The first 125
   characters are all Instagram shows before "more", so they carry the hook.
-- **Hashtags**: none in the caption, all in a first comment, roughly 25 per post
+- **Hashtags**: none in the caption, all in a second comment under the pinned
+  link (see Links below), roughly 25 per post
   against Instagram's limit of 30. CamelCase, so screen readers say "Book Editor"
   rather than one long noise. Rotating a few between posts stops every post
   looking identical to the algorithm.
@@ -109,13 +110,16 @@ what trips it.
   bid" or "it costs less alongside a CV" don't go stale when a figure moves.
   Checked against `pricing.html` on 5 August 2026. Post 1 still quotes prices in
   its caption because it is already published and doesn't get edited.
-- **Links**: never in the caption. The tracked `/ig_…` path goes at the top of
-  the first comment instead, followed by a blank line and then the hashtags, so
-  the whole comment pastes in one go:
+- **Links**: never in the caption. The tracked `/ig_…` path goes in a comment of
+  its own, posted first and pinned, and the hashtags follow as a second comment.
+  That's how posts 1 to 3 went out, and it keeps the link at the top under the
+  post rather than buried in a block of tags:
 
   ```
   https://writeasrain.github.io/ig_thesis or link in bio!
+  ```
 
+  ```
   #PhDLife #PhDChat …
   ```
 

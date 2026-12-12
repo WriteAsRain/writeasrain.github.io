@@ -6,15 +6,15 @@ the HTML.
 ## Caption
 
 ```
-KDP rejections don't explain themselves. You get a line about the file and you're left guessing which of forty things it meant.
+KDP's turned your file down, and the email's one line long, and it could mean about forty different things.
 
-Usually it's one of a handful: an EPUB that never validated, a cover at the wrong ratio, images below 300 DPI, a table of contents pointing at anchors that moved, or margins that don't clear the gutter once the book is actually bound.
+I'd start with the dull ones, because it's nearly always a dull one. See if the cover's the right shape, and if any of your images are under 300 DPI, and then tap your way through the contents page, because it might be pointing at a chapter that's moved since you made it. If it's a paperback I'd go and look at the inside margins as well. They'll seem fine on your screen, and then somebody glues the pages together and the ends of all your lines have gone down the crack.
 
-You get a validated EPUB 3 that works on KDP, Apple Books, Kobo, and Google Play. Adding the print interior gets you a print-ready PDF for KDP Print and IngramSpark, with trim size, margins, and gutters set for the page count rather than guessed.
+It might also be that the EPUB was never valid to begin with, and I'm sorry to say you can't really see that by looking. If you've had enough of it by now, and I wouldn't blame you, I can make you one that is, and it'll work on KDP, Apple Books, Kobo, and Google Play. I do print as well, so that's a PDF for KDP Print and IngramSpark, and I work the margins out from however many pages you've ended up with.
 
-Source files come with it. You're not renting your own book back off me: change a typo in two years and you can rebuild it yourself, or send it back and I'll do it.
+I'll give you the source files whatever happens. You're not renting your own book back off me, so if you spot a typo in two years' time you can fix it yourself, or send it back and I'll do it.
 
-Already been rejected? Send me the file and the message. I'll tell you what it is, free. Sometimes it's a five-minute fix and you don't need me at all, which is worth knowing before you pay anybody.
+And if you've got one of those emails sitting there now, send it to me with the file, and I'll tell you for free what I think they're on about. I'd be delighted if it took you five minutes and you didn't need me at all.
 
 writeasrainuk@gmail.com
 ```
@@ -24,16 +24,22 @@ writeasrainuk@gmail.com
 `https://writeasrain.github.io/ig_formatting` → `ebook-formatting-kdp.html`,
 campaign `formatting`.
 
-## First comment
+## Comments
 
-Paste all of this as one comment under the post. The link isn't clickable in a
-comment – nothing on Instagram is except the bio and Story stickers – but it's
-short enough to copy by hand, and "or link in bio" catches everyone who won't
-bother.
+Two comments, posted in this order, the same as posts 1 to 3. Pin the first so
+the link stays at the top under the post. The link isn't clickable in a comment
+– nothing on Instagram is except the bio and Story stickers – but it's short
+enough to copy by hand, and "or link in bio" catches everyone who won't bother.
+
+### First comment, pinned
 
 ```
 https://writeasrain.github.io/ig_formatting or link in bio!
+```
 
+### Second comment
+
+```
 #KDP #AmazonKDP #KindleDirectPublishing #EbookFormatting #BookFormatting #EPUB #IngramSpark #SelfPublishing #SelfPub #IndieAuthor #IndiePublishing #BookLaunch #PrintOnDemand #AuthorsOfInstagram #WritingCommunity #AmWriting #BookDesign #InteriorDesign #PublishingTips #AuthorTips #UKAuthors #Kobo #AppleBooks #FormattingHelp
 ```
 

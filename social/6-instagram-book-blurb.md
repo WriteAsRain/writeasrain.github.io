@@ -6,17 +6,15 @@ the HTML.
 ## Caption
 
 ```
-Nobody reads chapter one in the shop. They read the back, and they decide there.
+The most-read page of your book is the one on the back, and I bet it's the one you spent the least time on.
 
-Which means 150 words you wrote last, in a hurry, after eighteen months on the manuscript, are carrying the whole thing. It's the most-read page of your book by an enormous margin and usually the least-worked.
+I don't blame you at all. You've been at the novel for eighteen months, and then somebody tells you it needs 150 words for the cover, and you write them in a hurry because you never want to see the thing again. But that's what people read in the shop. They pick it up, they turn it over, they make their minds up, and chapter one never gets a look in.
 
-Writing a blurb is a different craft from writing the novel. It isn't a summary, and the commonest mistake is treating it as one – explaining the plot until there's no question left worth turning the page for. A blurb withholds. A synopsis tells. Authors are trained by the submission process to do the second and then asked to do the first.
+What usually happens is that you explain the plot. It's a perfectly sensible thing to do, especially if you've just been writing a synopsis for agents, because a synopsis is meant to tell them everything. A blurb's got to keep some of it back. If I already know how it all turns out by the time I've read the cover, I don't really need the book.
 
-What you get: the back cover blurb, the longer Amazon description with its formatting done properly, a hook line, and an author bio. Two rounds of revisions.
+When I write one you get the blurb for the back cover, the longer description for Amazon with the formatting done properly, a hook line, and an author bio, and there are two rounds of changes in case I've got something wrong. It's less if I'm already editing the book, and it's less for each of the others if there's a series.
 
-It costs less added to an edit I'm already doing, and less again for each further book in the same series.
-
-Send me the one you've got and I'll tell you what's wrong with it, free, before you decide anything.
+You might only want to know what's the matter with the one you've got. That's fine, send it over and I'll tell you, and I won't charge you for it.
 
 writeasrainuk@gmail.com
 ```
@@ -25,16 +23,22 @@ writeasrainuk@gmail.com
 
 `https://writeasrain.github.io/ig_blurb` → `book-blurb-writing.html`, campaign `blurb`.
 
-## First comment
+## Comments
 
-Paste all of this as one comment under the post. The link isn't clickable in a
-comment – nothing on Instagram is except the bio and Story stickers – but it's
-short enough to copy by hand, and "or link in bio" catches everyone who won't
-bother.
+Two comments, posted in this order, the same as posts 1 to 3. Pin the first so
+the link stays at the top under the post. The link isn't clickable in a comment
+– nothing on Instagram is except the bio and Story stickers – but it's short
+enough to copy by hand, and "or link in bio" catches everyone who won't bother.
+
+### First comment, pinned
 
 ```
 https://writeasrain.github.io/ig_blurb or link in bio!
+```
 
+### Second comment
+
+```
 #BookBlurb #BookDescription #BookMarketing #AmazonKDP #KDP #SelfPublishing #SelfPub #IndieAuthor #IndiePublishing #BookLaunch #AuthorsOfInstagram #WritingCommunity #AmWriting #BookEditor #Copywriting #BackCoverBlurb #AuthorTips #UKAuthors #WritingUK #BookSales #PublishingTips #BlurbWriting #AmazonAuthor #BookPromo
 ```
 
@@ -46,8 +50,9 @@ that a new account can actually surface in them.
 
 ## Notes
 
-- "A blurb withholds. A synopsis tells." is the line the post is built on. If
-  the caption needs cutting, cut from the pricing paragraph instead.
+- The synopsis paragraph (a synopsis tells them everything, a blurb keeps some
+  of it back) is what the post is built on. If the caption needs cutting, cut
+  from the pricing paragraph instead.
 - The free critique offer is the same shape as the free sample edit and should
   stay in every post that can honestly carry one.
 - Prices checked against pricing.html on 5 August 2026.
