@@ -1909,8 +1909,12 @@ details[open] > .faq-a {
   .footer-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-brand { grid-column: 1 / -1; }
 }
-/* The dark-mode toggle is fixed to the bottom-right corner, so on a phone the
-   privacy button moves under the copyright line to stay clear of it. */
+/* The dark-mode toggle is fixed to the bottom-right corner, so the privacy
+   button is held clear of it whenever the container reaches that corner, and
+   on a phone it moves under the copyright line. */
+@media (max-width: 1200px) {
+  .footer-bottom { padding-right: 72px; }
+}
 @media (max-width: 600px) {
-  .footer-bottom { flex-direction: column; align-items: flex-start; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; padding-right: 0; }
 }
