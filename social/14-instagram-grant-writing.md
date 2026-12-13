@@ -10,11 +10,11 @@ The best project in the pile doesn't always get the money. Quite often it goes t
 
 I hate that it works like that, but I can see how it happens. Somebody's got dozens of these to read, and a list of criteria to mark them against, and they can only give you marks for what's on the form. If you've missed one of the questions then you get nothing for it, and it's no good that your treasurer could have told them all about it over a cup of tea.
 
-So I'm a bit of a bore about the guidance notes. I read them all, including the appendix, and I go through your bid making sure that every single thing they've asked for has got an answer, in the sort of words they use, with some evidence to back it up.
+So I'm a bit obsessive about the guidance notes. I read them all, including the appendix, and I go through your bid making sure that every single thing they've asked for has got an answer, in the sort of words they use, with some evidence to back it up.
 
-Before any of that, though, I'd want to know if it's worth your while. Tell me which fund it is and what you do, and I'll tell you for free if I think you're eligible and if I think you'd have a chance. It might be a no, and I'm sorry if it is, but I'd much sooner you heard it from me on a Tuesday than from them in four months.
+Before any of that, though, I'd want to know if it's worth your while. Tell me which fund it is and what you do, and I'll tell you for free if I think you're eligible and if I think you'd have a chance. It might be a no, and I'm sorry if it is, but I'd much rather you heard it from me on a Tuesday than from them in four months.
 
-I charge a set price for each bid, and it's less if you've got a draft and you'd only like me to edit it. I don't work on commission. If I only got paid when you won, I'd be awfully tempted to promise them things you can't do, and then you'd be the one who had to go and do them.
+I charge a set price for each bid, and it's less if you've got a draft and you'd only like me to edit it. I don't work on commission. If I only got paid when you won, I'd be very tempted to promise them things you can't do, and then you'd be the one who had to go and do them.
 
 writeasrainuk@gmail.com
 ```

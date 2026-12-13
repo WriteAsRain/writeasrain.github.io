@@ -14,7 +14,7 @@ I do read them, so this is what I'd do with yours.
 
 If it's a romance you'd get a series bible, with the names, the timelines, and who's whose cousin, and then book six still agrees with book one. The heat level goes in there as well, and it stays exactly where you put it, because it's your book and I'm only editing it.
 
-With crime and thrillers I keep a timeline of the clues, and what the reader knows by when, so at the end you can see for yourself if the reveal's fair. I'll check the police procedure against what the British police do, too. Most of us learned ours from American telly.
+With crime and thrillers I keep a timeline of the clues, and what the reader knows by when, so at the end you can see for yourself if the reveal's fair. I'll check the police procedure against what the British police do, too. Most of us learned ours from American TV.
 
 For fantasy and sci-fi I make a glossary out of your own words, and after that your spellings are the ones I check everything against, however many apostrophes there are. I know these tend to be long, so the rate per 1,000 words is up on my website where you can see it.
 

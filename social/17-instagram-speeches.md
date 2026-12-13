@@ -13,7 +13,7 @@ I expect you've already got the stories. Getting them into five minutes that you
 
 If it were me I'd be worried that it was going to last for eleven minutes and nobody would tell me until the next day. Or I'd have written something that looked lovely on my laptop, and then I'd be up at the front with a squealing microphone, halfway through a sentence that no human being could get to the end of.
 
-I'd sooner talk to you than send you a questionnaire, for that reason. You can ramble on about them for as long as you like, and I'll be nosy, and then I'll write the speech out of whatever you've told me so that it comes out sounding like you. You'd be able to tell straight away if I'd used a template, and so would everybody at the wedding.
+I'd rather talk to you than send you a questionnaire, for that reason. You can ramble on about them for as long as you like, and I'll be nosy, and then I'll write the speech out of whatever you've told me so that it comes out sounding like you. You'd be able to tell straight away if I'd used a template, and so would everybody at the wedding.
 
 I time it to fit your slot, and I scribble notes in the margin for you, mostly about where to pause. A pause after a good line feels like it goes on for about a fortnight when you're up there, I know, but you've got to leave one or they won't have time to laugh.
 

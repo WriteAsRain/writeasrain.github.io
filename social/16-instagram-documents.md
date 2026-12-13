@@ -8,9 +8,9 @@ the HTML.
 ```
 There's a letter you've been meaning to write to the council since about March, and it's still on the back of an envelope.
 
-I know how it goes. You get as far as "I am writing to", and then you remember how cross you are, and after that it isn't a letter you can send to anybody. I'm not cross with them, so it's a lot easier for me.
+I know how it goes. You get as far as "I am writing to", and then you remember how angry you are, and after that it isn't a letter you can send to anybody. I'm not angry with them, so it's a lot easier for me.
 
-I don't think people know who to ask about this sort of thing. If your boiler breaks then you ring somebody, but if your committee's been told on Monday that it needs a policy by Thursday, or your insurer wants it all in writing, you just sort of sit there looking at each other. So you can ask me, and I'll do your reports as well, and anything personal that you'd sooner not show to a friend.
+I don't think people know who to ask about this sort of thing. If your boiler breaks then you ring somebody, but if your committee's been told on Monday that it needs a policy by Thursday, or your insurer wants it all in writing, you just sort of sit there looking at each other. So you can ask me, and I'll do your reports as well, and anything personal that you'd rather not show to a friend.
 
 Send me what you've got, and I really do mean what you've got. You can take a photo of your handwriting and I'll squint at it, and I don't mind listening to a voice note with the kettle going. If it's a draft that you've rewritten six times and gone off completely then that's even better, because it costs less when I'm only putting it straight. You'll have it back in Word and as a PDF, and if it's a big one I'll tell you the price of the whole thing before I start.
 

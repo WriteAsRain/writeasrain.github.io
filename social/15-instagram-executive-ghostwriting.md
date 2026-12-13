@@ -14,7 +14,7 @@ So how about we just talk, for about forty minutes, once a month? I'll record it
 
 I'll turn it into four posts a month for you, or eight, or four and an email newsletter if you've got a list. They'll be made out of what you said and the way you said it, so if you go off on tangents then we can talk about how many of those you'd like to keep.
 
-You'll see every one of them before anybody else does, and if you don't approve it then it doesn't go out. I leave the posting to you, so I won't ever need your password. I also won't tell a soul that I wrote them. You won't find my name at the bottom or yours in a portfolio, and as far as the rest of LinkedIn's concerned I don't exist.
+You'll see every one of them before anybody else does, and if you don't approve it then it doesn't go out. I leave the posting to you, so I won't ever need your password. I also won't tell anybody that I wrote them. You won't find my name at the bottom or yours in a portfolio, and as far as the rest of LinkedIn's concerned I don't exist.
 
 I'll do the first one for free, before you've signed up for anything, because I'd rather we both found out early if it doesn't sound like you.
 

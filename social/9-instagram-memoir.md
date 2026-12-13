@@ -8,7 +8,7 @@ the HTML.
 ```
 Everything in your memoir really happened, and I'm afraid that isn't enough to make anybody keep reading.
 
-I know it feels as though it should be, after all that. The trouble is that I've never met your grandmother, so I need a reason to want to know what she did next, and "and then it was 1987" doesn't quite do it. When I edit a memoir I'm mostly hunting for the thread that runs through it. I can be a bit of a brute about it as well, because there's nearly always a year you'd love to keep that hasn't got anything to do with the rest.
+I know it feels as though it should be, after all that. The trouble is that I've never met your grandmother, so I need a reason to want to know what she did next, and "and then it was 1987" doesn't quite do it. When I edit a memoir I'm mostly hunting for the thread that runs through it. I can be a bit ruthless about it as well, because there's nearly always a year you'd love to keep that hasn't got anything to do with the rest.
 
 I should explain that I do two different jobs here, since it's easy to ask for the wrong one. If you've written it already then I'm your editor, and it costs the same as editing any other book. If you haven't written it, and you'd like to just tell it to me, then I'm your ghostwriter, and that's a lot more because I've got hours of you to listen to and then a whole book to write. Some of those do get published. Mostly, though, they're printed for the family, and I expect they get read a lot more often than anything on the bestseller list.
 
