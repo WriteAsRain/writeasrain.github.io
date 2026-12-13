@@ -17,7 +17,7 @@ You really don't need to write anything down before you get in touch. One phone 
 
 Once I've written it I'll go back through it and mark the places where you might need to stop for a moment. I put in quite a lot of them. You'll probably have braced yourself for the sad part, and then it turns out to be the line about the mug that gets you.
 
-If the funeral's on Friday, please just tell me that it's on Friday. It's nearly always short notice and it won't cause me any trouble.
+If the funeral's on Friday, please just tell me that it's on Friday. It's nearly always short notice and you won't be putting me out.
 
 And you might find that talking about them was all you needed, and you'd like to write it yourself. I'd be glad if you did, and I wouldn't charge you for the conversation.
 

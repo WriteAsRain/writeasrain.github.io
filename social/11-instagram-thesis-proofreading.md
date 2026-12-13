@@ -8,7 +8,7 @@ the HTML.
 ```
 Your university's got a proofreading policy, and it's probably four clicks down in a PDF that nobody's mentioned to you.
 
-I'd want to see it before I did anything, and I'm a bit surprised by how rarely it comes up when people are selling this. If yours says you can't have a proofreader then I can't help you, and I'd rather we both found that out before you'd paid me. It'll probably say that you can, so long as I keep to the surface and leave the argument, the structure, and the content to you, and there might be a line near the bottom about declaring it that you'd have been quite annoyed to find out about afterwards.
+I'd want to see it before I did anything, and I'm a bit surprised by how rarely it comes up when people are selling this. If yours says you can't have a proofreader then I can't help you, and I'd sooner we both found that out before you'd paid me. It'll probably say that you can, so long as I keep to the surface and leave the argument, the structure, and the content to you, and there might be a line near the bottom about declaring it that you'd have been quite annoyed to find out about afterwards.
 
 So send me the policy, or tell me where you're studying if you can't find it and I'll have a look as well. Then I'll write and tell you what I'm going to change and what I'm not, and you'll have that from me before I start. I'm really only there for the spelling, punctuation, grammar, formatting, and references, and to notice when you've hyphenated something in chapter one and then stopped bothering by chapter seven. Nothing gets added, and if I think I'd have put a sentence differently I'll keep that to myself.
 
