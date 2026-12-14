@@ -9,8 +9,8 @@ tells you what people actually saw.
 
 To post something again with a new caption, add a `-repost.md` file next to the
 original and leave the original alone. Posts 1 to 3 each have one, written to
-match the captions on posts 4 to 18. The graphics, links, and hashtags are the
-same as the first time.
+match the captions on posts 4 to 18. The links and hashtags are the same as the
+first time, and so are the graphics, except that post 1's is now portrait.
 
 ## Format
 
@@ -19,7 +19,8 @@ preview at 4:5, so a portrait image fills the cell and a square one gets cropped
 or boxed. Portrait also takes up more of the screen as someone scrolls past,
 which is the whole game.
 
-Post 1 predates this and is 1080 × 1080. It stays that way — see the rule above.
+Post 1 predates this and went out at 1080 × 1080 (v3), so that file stays as it
+is. Its repost uses v4, which has the same words laid out in portrait.
 
 The landscape 1.91:1 shape is for link previews on other platforms and is the
 worst of the three here: it occupies the least vertical space in the feed.

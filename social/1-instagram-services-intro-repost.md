@@ -1,6 +1,7 @@
-# Repost caption for 1-instagram-services-intro-v3.png
+# Repost caption for 1-instagram-services-intro-v4.png
 
-Same graphic as the first time, with a new caption in the website's voice.
+**Post v4, and only v4.** It's the portrait version of the graphic. The words on it
+are the same as v3's, which went out the first time and was square.
 
 ## Caption
 
@@ -50,5 +51,6 @@ https://writeasrain.github.io/ig_services_intro or link in bio!
   was because it's the record of the first posting.
 - No prices this time. The graphic already carries all four, so the caption won't
   go stale when one changes.
-- The graphic is still the square v3, 1080 x 1080. Posts 2 onwards are portrait.
+- v4 is 1080 x 1350, like posts 2 onwards. The text in the four cards is about a
+  quarter bigger than on v3, so it's easier to read on a phone.
 - "Not that you'll want to!" is carried over from the first caption on purpose.
