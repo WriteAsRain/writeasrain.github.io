@@ -1,6 +1,9 @@
-# Repost caption for 3-instagram-free-sample-edit.png
+# Repost caption for post 3, now a carousel
 
-Same graphic as the first time, with a new caption in the website's voice.
+Upload the five slides in `carousels/03-free-sample-edit/`, in number order.
+
+`3-instagram-free-sample-edit.png` is the single picture from the first time, kept as
+a spare.
 
 ## Caption
 
@@ -48,6 +51,6 @@ https://writeasrain.github.io/ig_free_sample or link in bio!
   because it's the record of the first posting.
 - The first caption called testimonials worthless. The website has real ones on
   it, so this version says they're real and that your own first chapter is the
-  better test. That still fits the last line on the graphic.
+  better test.
 - "Sometimes I'm not, and you'll hear that too" is carried over. Keep it.
 - Pin this one to the profile grid once it's up.

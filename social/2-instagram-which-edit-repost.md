@@ -1,6 +1,11 @@
-# Repost caption for 2-instagram-which-edit.png
+# Repost caption for post 2, now a carousel
 
-Same graphic as the first time, with a new caption in the website's voice.
+Upload the seven slides in `carousels/02-which-edit/`, in number order. They show one
+paragraph edited three ways, and it's the same paragraph as on the website page this
+post links to.
+
+`2-instagram-which-edit.png` is the single picture from the first time, kept as a
+spare.
 
 ## Caption
 

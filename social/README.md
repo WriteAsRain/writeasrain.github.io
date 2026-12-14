@@ -1,7 +1,9 @@
 # Social
 
-Instagram assets. One numbered post per file set: a `.md` holding the caption
-and hashtags, a `.html` holding the graphic, and the `.png` rendered from it.
+Instagram assets, numbered by post. Each has a `.md` holding the caption and
+hashtags. Posts 1 to 17 are carousels, with their slides in `carousels/`. Post 18 is a
+single picture. Every post also has a `.html` and `.png` of its single picture, which
+posts 1 to 17 now only keep as a spare.
 
 **Don't edit a post that has already gone out.** Once something is published the
 file is a record of what was posted, and changing it means the folder no longer
@@ -10,17 +12,23 @@ tells you what people actually saw.
 To post something again with a new caption, add a `-repost.md` file next to the
 original and leave the original alone. Posts 1 to 3 each have one, written to
 match the captions on posts 4 to 18. The links and hashtags are the same as the
-first time, and so are the graphics, except that post 1's is now portrait.
+first time, and the pictures are now carousels.
 
 ## Format
 
-**4:5 portrait, 1080 × 1350.** Instagram's feed and its profile grid both
-preview at 4:5, so a portrait image fills the cell and a square one gets cropped
-or boxed. Portrait also takes up more of the screen as someone scrolls past,
-which is the whole game.
+**4:5 portrait, 1080 × 1350**, for every slide and every single picture. It takes up
+more of the screen than a square as someone scrolls past, which is the whole game.
 
-Post 1 predates this and went out at 1080 × 1080 (v3), so that file stays as it
-is. Its repost uses v4, which has the same words laid out in portrait.
+The profile grid shows a 3:4 crop, so it trims 34px off each side of a 4:5 picture.
+Nothing that matters sits in that strip on any of these.
+
+Post 1 first went out at 1080 × 1080 (v3), so that file stays as it is. Its spare
+single picture for the repost is v4, which has the same words laid out in portrait.
+
+**Carousels for posts 1 to 17.** Upload the slides in number order. Instagram uses the
+first slide to set the shape of the rest, and they're all the same size anyway. Post 18,
+the eulogy, stays a single picture on purpose: somebody planning a funeral shouldn't
+have to swipe.
 
 The landscape 1.91:1 shape is for link previews on other platforms and is the
 worst of the three here: it occupies the least vertical space in the feed.
@@ -78,7 +86,20 @@ one has a real page to land on.
 It also makes the results legible. One campaign tag per post means you find out
 which service actually pulls, which four broad posts could never tell you.
 
-## Building the graphics
+## Building the carousels
+
+```bash
+python scripts/build-carousels.py         # build and check all of them
+python scripts/build-carousels.py 2 14    # just posts 2 and 14
+```
+
+The words on the slides live in
+[scripts/carousel_copy.py](../scripts/carousel_copy.py). The slides land in
+`carousels/<post>/`, and nothing is written for a post if any of its text runs out of
+room. Fonts, icons, and colours are read from `build-social.py`, so the carousels and
+the single pictures always match.
+
+## Building the single pictures
 
 ```bash
 python scripts/build-social.py            # write the HTML
@@ -110,11 +131,11 @@ what trips it.
   against Instagram's limit of 30. CamelCase, so screen readers say "Book Editor"
   rather than one long noise. Rotating a few between posts stops every post
   looking identical to the algorithm.
-- **Prices**: on the graphic only, never written out in the caption. The image
-  carries the number and the caption explains the thing, which means a price
-  change touches the `POSTS` table and nothing else. Captions saying "priced per
+- **Prices**: on the slides or the picture only, never written out in the caption. The
+  image carries the number and the caption explains the thing. A price change
+  touches `carousel_copy.py` (and the `POSTS` table, for the spare) and nothing else. Captions saying "priced per
   bid" or "it costs less alongside a CV" don't go stale when a figure moves.
-  Checked against `pricing.html` on 5 August 2026. Post 1's first caption
+  The slides were checked against `pricing.html` on 14 December 2026. Post 1's first caption
   still quotes prices because it is already published and doesn't get edited. Its
   repost caption has none.
 - **Links**: never in the caption. The tracked `/ig_…` path goes in a comment of

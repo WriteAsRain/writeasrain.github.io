@@ -1,7 +1,10 @@
-# Caption for 8-instagram-submission-package.png
+# Caption for post 8, a carousel
 
-Graphic built by `scripts/build-social.py` (post 8). Edit the copy there, not in
-the HTML.
+Upload the six slides in `carousels/08-submission-package/`, in number order. Edit their copy in
+`scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 8`.
+
+`8-instagram-submission-package.png` is the single picture the carousel replaced, kept as a spare.
+Its copy is in `scripts/build-social.py`.
 
 ## Caption
 

@@ -1,7 +1,10 @@
-# Caption for 5-instagram-genre-fiction.png
+# Caption for post 5, a carousel
 
-Graphic built by `scripts/build-social.py` (post 5). Edit the copy there, not in
-the HTML.
+Upload the five slides in `carousels/05-genre-fiction/`, in number order. Edit their copy in
+`scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 5`.
+
+`5-instagram-genre-fiction.png` is the single picture the carousel replaced, kept as a spare.
+Its copy is in `scripts/build-social.py`.
 
 ## Caption
 

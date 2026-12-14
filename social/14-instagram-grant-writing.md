@@ -1,7 +1,10 @@
-# Caption for 14-instagram-grant-writing.png
+# Caption for post 14, a carousel
 
-Graphic built by `scripts/build-social.py` (post 14). Edit the copy there, not in
-the HTML.
+Upload the six slides in `carousels/14-grant-writing/`, in number order. Edit their copy in
+`scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 14`.
+
+`14-instagram-grant-writing.png` is the single picture the carousel replaced, kept as a spare.
+Its copy is in `scripts/build-social.py`.
 
 ## Caption
 

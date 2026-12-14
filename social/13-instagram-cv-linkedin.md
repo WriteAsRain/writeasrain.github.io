@@ -1,7 +1,10 @@
-# Caption for 13-instagram-cv-linkedin.png
+# Caption for post 13, a carousel
 
-Graphic built by `scripts/build-social.py` (post 13). Edit the copy there, not in
-the HTML.
+Upload the six slides in `carousels/13-cv-linkedin/`, in number order. Edit their copy in
+`scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 13`.
+
+`13-instagram-cv-linkedin.png` is the single picture the carousel replaced, kept as a spare.
+Its copy is in `scripts/build-social.py`.
 
 ## Caption
 

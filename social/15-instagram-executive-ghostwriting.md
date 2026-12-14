@@ -1,7 +1,10 @@
-# Caption for 15-instagram-executive-ghostwriting.png
+# Caption for post 15, a carousel
 
-Graphic built by `scripts/build-social.py` (post 15). Edit the copy there, not in
-the HTML.
+Upload the six slides in `carousels/15-executive-ghostwriting/`, in number order. Edit their copy in
+`scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 15`.
+
+`15-instagram-executive-ghostwriting.png` is the single picture the carousel replaced, kept as a spare.
+Its copy is in `scripts/build-social.py`.
 
 ## Caption
 

@@ -1,7 +1,10 @@
-# Caption for 10-instagram-academic-editing.png
+# Caption for post 10, a carousel
 
-Graphic built by `scripts/build-social.py` (post 10). Edit the copy there, not in
-the HTML.
+Upload the six slides in `carousels/10-academic-editing/`, in number order. Edit their copy in
+`scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 10`.
+
+`10-instagram-academic-editing.png` is the single picture the carousel replaced, kept as a spare.
+Its copy is in `scripts/build-social.py`.
 
 ## Caption
 

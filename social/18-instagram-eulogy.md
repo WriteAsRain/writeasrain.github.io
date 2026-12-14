@@ -3,6 +3,9 @@
 Graphic built by `scripts/build-social.py` (post 18). Edit the copy there, not in
 the HTML.
 
+This is the one post that stays a single picture. Somebody planning a funeral
+shouldn't have to swipe through slides to find out if you can help.
+
 Split out of the speeches post. Same skill and the same price, but a different
 reader in a different state of mind, and the tone here is doing most of the work.
 

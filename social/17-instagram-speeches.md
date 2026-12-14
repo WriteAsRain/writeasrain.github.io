@@ -1,7 +1,10 @@
-# Caption for 17-instagram-speeches.png
+# Caption for post 17, a carousel
 
-Graphic built by `scripts/build-social.py` (post 17). Edit the copy there, not in
-the HTML.
+Upload the seven slides in `carousels/17-speeches/`, in number order. Edit their copy in
+`scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 17`.
+
+`17-instagram-speeches.png` is the single picture the carousel replaced, kept as a spare.
+Its copy is in `scripts/build-social.py`.
 
 Eulogies were split out of this post into post 18. Keep them apart: see the note
 at the foot of this file.

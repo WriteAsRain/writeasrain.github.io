@@ -1,7 +1,10 @@
-# Repost caption for 1-instagram-services-intro-v4.png
+# Repost caption for post 1, now a carousel
 
-**Post v4, and only v4.** It's the portrait version of the graphic. The words on it
-are the same as v3's, which went out the first time and was square.
+Upload the six slides in `carousels/01-services-intro/`, in number order.
+
+The single picture is the spare. If you'd rather post that, use
+`1-instagram-services-intro-v4.png`, which is portrait. The square v3 is the one that
+went out the first time.
 
 ## Caption
 
@@ -49,8 +52,6 @@ https://writeasrain.github.io/ig_services_intro or link in bio!
 
 - Replaces the caption in `1-instagram-services-intro-v2.md`, which stays as it
   was because it's the record of the first posting.
-- No prices this time. The graphic already carries all four, so the caption won't
-  go stale when one changes.
-- v4 is 1080 x 1350, like posts 2 onwards. The text in the four cards is about a
-  quarter bigger than on v3, so it's easier to read on a phone.
+- No prices this time. They're on the slides, so the caption won't go stale when one
+  changes.
 - "Not that you'll want to!" is carried over from the first caption on purpose.
