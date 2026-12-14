@@ -7,6 +7,11 @@ and hashtags, a `.html` holding the graphic, and the `.png` rendered from it.
 file is a record of what was posted, and changing it means the folder no longer
 tells you what people actually saw.
 
+To post something again with a new caption, add a `-repost.md` file next to the
+original and leave the original alone. Posts 1 to 3 each have one, written to
+match the captions on posts 4 to 18. The graphics, links, and hashtags are the
+same as the first time.
+
 ## Format
 
 **4:5 portrait, 1080 × 1350.** Instagram's feed and its profile grid both
@@ -108,8 +113,9 @@ what trips it.
   carries the number and the caption explains the thing, which means a price
   change touches the `POSTS` table and nothing else. Captions saying "priced per
   bid" or "it costs less alongside a CV" don't go stale when a figure moves.
-  Checked against `pricing.html` on 5 August 2026. Post 1 still quotes prices in
-  its caption because it is already published and doesn't get edited.
+  Checked against `pricing.html` on 5 August 2026. Post 1's first caption
+  still quotes prices because it is already published and doesn't get edited. Its
+  repost caption has none.
 - **Links**: never in the caption. The tracked `/ig_…` path goes in a comment of
   its own, posted first and pinned, and the hashtags follow as a second comment.
   That's how posts 1 to 3 went out, and it keeps the link at the top under the
