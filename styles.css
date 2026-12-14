@@ -757,6 +757,20 @@ html:not(.js) .testimonial-dots { display: none; }
 
 .contact-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 
+/* The line asking people not to pitch for work. It sits between the buttons
+   and the form, so it's seen whichever of the two somebody goes for. The id is
+   there to outrank the paragraph rules of both wrappers this section comes in:
+   .contact-inner on the homepage, .cta-band everywhere else. */
+#contact .contact-notice {
+  margin: 32px 0 0;
+  padding: 14px 20px;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+.contact-notice strong { color: var(--ink); }
+
 .contact-divider {
   display: flex;
   align-items: center;
