@@ -1,9 +1,9 @@
 # Caption for post 4, a carousel
 
-Upload the seven slides in `carousels/04-book-ghostwriting/`, in number order. Edit their copy in
+Upload the seven slides in this folder, in number order. Edit their copy in
 `scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 4`.
 
-`4-instagram-book-ghostwriting.png` is the single picture the carousel replaced, kept as a spare.
+`social/4-instagram-book-ghostwriting.png` is the single picture the carousel replaced, kept as a spare.
 Its copy is in `scripts/build-social.py`.
 
 ## Caption

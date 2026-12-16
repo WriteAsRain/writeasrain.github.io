@@ -1,18 +1,25 @@
 # Social
 
-Instagram assets, numbered by post. Each has a `.md` holding the caption and
-hashtags. Posts 1 to 17 are carousels, with their slides in `carousels/`. Post 18 is a
-single picture. Every post also has a `.html` and `.png` of its single picture, which
-posts 1 to 17 now only keep as a spare.
+Instagram assets, numbered by post.
 
-**Don't edit a post that has already gone out.** Once something is published the
-file is a record of what was posted, and changing it means the folder no longer
-tells you what people actually saw.
+**Everything you need to post is in `carousels/`, one folder per post.** Each folder
+holds the slides and a `-caption.md` with the caption, the link comment, and the
+hashtags. Posts 1 to 17 are carousels. Post 18 is a single picture, and its folder
+holds a copy of it (`18-eulogy.png`).
 
-To post something again with a new caption, add a `-repost.md` file next to the
-original and leave the original alone. Posts 1 to 3 each have one, written to
-match the captions on posts 4 to 18. The links and hashtags are the same as the
-first time, and the pictures are now carousels.
+The `.html` and `.png` files loose in this folder are the single pictures each post
+started as. Posts 1 to 17 only keep them as spares, and post 18's is the one its copy
+comes from.
+
+**The original captions are in `original-captions/`.** For posts 1 to 3 that's the
+caption that actually went out in August. For posts 4 to 18 it's the first draft from
+August, before the December rewrite; those posts hadn't gone out yet.
+
+**Don't edit a post that has already gone out.** Once something is published its
+original caption is the record of what was posted, and changing it means the folder
+no longer tells you what people actually saw. To post something again, write the new
+caption in the post's folder and leave the original where it is, which is what posts
+1 to 3 do. The links and hashtags are the same as the first time.
 
 ## Format
 

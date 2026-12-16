@@ -1,8 +1,8 @@
 # Repost caption for post 3, now a carousel
 
-Upload the five slides in `carousels/03-free-sample-edit/`, in number order.
+Upload the five slides in this folder, in number order.
 
-`3-instagram-free-sample-edit.png` is the single picture from the first time, kept as
+`social/3-instagram-free-sample-edit.png` is the single picture from the first time, kept as
 a spare.
 
 ## Caption
@@ -47,8 +47,8 @@ https://writeasrain.github.io/ig_free_sample or link in bio!
 
 ## Notes
 
-- Replaces the caption in `3-instagram-free-sample-edit.md`, which stays as it was
-  because it's the record of the first posting.
+- Replaces the caption that went out the first time. That one is kept, unchanged,
+  in `social/original-captions/03-free-sample-edit-original.md`.
 - The first caption called testimonials worthless. The website has real ones on
   it, so this version says they're real and that your own first chapter is the
   better test.

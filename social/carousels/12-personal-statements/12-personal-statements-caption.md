@@ -1,9 +1,9 @@
 # Caption for post 12, a carousel
 
-Upload the six slides in `carousels/12-personal-statements/`, in number order. Edit their copy in
+Upload the six slides in this folder, in number order. Edit their copy in
 `scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 12`.
 
-`12-instagram-personal-statements.png` is the single picture the carousel replaced, kept as a spare.
+`social/12-instagram-personal-statements.png` is the single picture the carousel replaced, kept as a spare.
 Its copy is in `scripts/build-social.py`.
 
 ## Caption

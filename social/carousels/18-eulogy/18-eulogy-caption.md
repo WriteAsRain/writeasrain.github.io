@@ -1,4 +1,7 @@
-# Caption for 18-instagram-eulogy.png
+# Caption for post 18, a single picture
+
+Upload `18-eulogy.png` from this folder. It's a copy of `social/18-instagram-eulogy.png`, so if
+that one is ever rebuilt, copy it in here again.
 
 Graphic built by `scripts/build-social.py` (post 18). Edit the copy there, not in
 the HTML.

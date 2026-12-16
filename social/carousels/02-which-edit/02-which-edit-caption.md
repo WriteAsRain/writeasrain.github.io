@@ -1,10 +1,10 @@
 # Repost caption for post 2, now a carousel
 
-Upload the seven slides in `carousels/02-which-edit/`, in number order. They show one
+Upload the seven slides in this folder, in number order. They show one
 paragraph edited three ways, and it's the same paragraph as on the website page this
 post links to.
 
-`2-instagram-which-edit.png` is the single picture from the first time, kept as a
+`social/2-instagram-which-edit.png` is the single picture from the first time, kept as a
 spare.
 
 ## Caption
@@ -53,8 +53,8 @@ https://writeasrain.github.io/ig_which_edit or link in bio!
 
 ## Notes
 
-- Replaces the caption in `2-instagram-which-edit.md`, which stays as it was
-  because it's the record of the first posting.
+- Replaces the caption that went out the first time. That one is kept, unchanged,
+  in `social/original-captions/02-which-edit-original.md`.
 - The "none of them yet" line is carried over and is deliberate. Turning work away
   in public is the most credible thing on the account.
 - "Please don't buy both" is true: a copyedit includes a proofread at the end.

@@ -1,9 +1,9 @@
 # Caption for post 15, a carousel
 
-Upload the six slides in `carousels/15-executive-ghostwriting/`, in number order. Edit their copy in
+Upload the six slides in this folder, in number order. Edit their copy in
 `scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 15`.
 
-`15-instagram-executive-ghostwriting.png` is the single picture the carousel replaced, kept as a spare.
+`social/15-instagram-executive-ghostwriting.png` is the single picture the carousel replaced, kept as a spare.
 Its copy is in `scripts/build-social.py`.
 
 ## Caption

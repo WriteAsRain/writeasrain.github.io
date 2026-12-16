@@ -1,9 +1,9 @@
 # Caption for post 8, a carousel
 
-Upload the six slides in `carousels/08-submission-package/`, in number order. Edit their copy in
+Upload the six slides in this folder, in number order. Edit their copy in
 `scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 8`.
 
-`8-instagram-submission-package.png` is the single picture the carousel replaced, kept as a spare.
+`social/8-instagram-submission-package.png` is the single picture the carousel replaced, kept as a spare.
 Its copy is in `scripts/build-social.py`.
 
 ## Caption

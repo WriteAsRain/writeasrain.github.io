@@ -1,9 +1,9 @@
 # Repost caption for post 1, now a carousel
 
-Upload the six slides in `carousels/01-services-intro/`, in number order.
+Upload the six slides in this folder, in number order.
 
 The single picture is the spare. If you'd rather post that, use
-`1-instagram-services-intro-v4.png`, which is portrait. The square v3 is the one that
+`social/1-instagram-services-intro-v4.png`, which is portrait. The square v3 is the one that
 went out the first time.
 
 ## Caption
@@ -50,8 +50,8 @@ https://writeasrain.github.io/ig_services_intro or link in bio!
 
 ## Notes
 
-- Replaces the caption in `1-instagram-services-intro-v2.md`, which stays as it
-  was because it's the record of the first posting.
+- Replaces the caption that went out the first time. That one is kept, unchanged,
+  in `social/original-captions/01-services-intro-original.md`.
 - No prices this time. They're on the slides, so the caption won't go stale when one
   changes.
 - "Not that you'll want to!" is carried over from the first caption on purpose.

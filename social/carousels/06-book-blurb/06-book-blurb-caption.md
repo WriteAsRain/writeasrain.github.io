@@ -1,9 +1,9 @@
 # Caption for post 6, a carousel
 
-Upload the seven slides in `carousels/06-book-blurb/`, in number order. Edit their copy in
+Upload the seven slides in this folder, in number order. Edit their copy in
 `scripts/carousel_copy.py`, then run `python scripts/build-carousels.py 6`.
 
-`6-instagram-book-blurb.png` is the single picture the carousel replaced, kept as a spare.
+`social/6-instagram-book-blurb.png` is the single picture the carousel replaced, kept as a spare.
 Its copy is in `scripts/build-social.py`.
 
 ## Caption

@@ -78,7 +78,12 @@ CSS = """
   .bar .go { display: flex; align-items: center; gap: 18px; font-size: 25px; font-weight: 500; }
   .arrow { width: 46px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
-  h1, h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; text-wrap: balance; }
+  /* Chrome drops the joined letters (fi, ff, fl) whenever letter-spacing isn't
+     zero, and the headings below are all tightened a touch. In Playfair that
+     leaves the ball on the f sitting on the dot of the i, so "find" reads as
+     "fïnd". Asking for the ligatures by name puts them back. */
+  h1, h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; text-wrap: balance;
+           font-feature-settings: "liga" 1; }
   p { text-wrap: pretty; }
 
   /* --- Slide 1 --- */
