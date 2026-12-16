@@ -24,7 +24,7 @@ writeasrainuk@gmail.com
 
 ## Link
 
-`https://writeasrain.github.io/ig_academic` → `journal-english-editing.html`,
+`https://writeasrain.github.io/ig_academic` → `academic-editing.html`,
 campaign `academic`.
 
 ## Comments

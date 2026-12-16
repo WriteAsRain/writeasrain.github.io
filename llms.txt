@@ -38,11 +38,14 @@ Base prices cover manuscripts up to 60,000 words; longer works add a per-1,000-w
 - CVs & LinkedIn Profiles: £75 for a CV rewrite, £120 for CV and LinkedIn profile together. Rewritten for the target role, quantified achievements, formatted for applicant tracking software, two rounds of revisions included.
 - Cover Letters & Supporting Statements: £30 for one letter written to one advert, or an NHS, local government, university, or charity supporting statement answered criterion by criterion against the person specification. £95 with a CV rewrite, £140 with CV and LinkedIn. A plain text version is supplied for application portals, and the structure is explained so the applicant can repeat it. Reviewing an existing letter is free.
 
-## Business & Occasions
+## Business
 
 - Grant & Bid Writing: from £300 per bid. Funding applications and tenders for small charities and SMEs, answering funder guidance point by point and framed the way assessors score. Editing of existing drafts at a reduced rate.
 - Executive Ghostwriting: £300 per month for the conversation and four LinkedIn posts, or £500 for eight posts, or four posts and one email newsletter, decided month by month. Built from one recorded conversation of thirty to forty minutes, with two rounds of edits on each piece. The conversation is a fixed cost on either tier, so four posts is not half the price of eight. Short-form writing is priced above the per-word rate of long-form work here, on the same reasoning that puts a 150-word book blurb at £120. Longer pieces (talk abstracts, case studies, trade opinion pieces) quoted separately. Sign-off on every word, no account access required, no minimum term, and no credit taken anywhere. A first conversation and one post are free.
 - Documents & Letters: from £30 for a letter or single-page document; longer or structured documents quoted as one flat price; tidying up an existing draft costs less. A letter written to a job advert costs the same but is a different job, handled as a cover letter. Handwritten pages, phone photographs, voice notes, or a rough draft turned into a finished document. Complaint letters, appeals, resignations, and difficult personal letters; business and organisation documents including proposals, reports, policies, procedures, handover notes, committee papers, constitutions, and one-off newsletters (a newsletter written in the client's voice every month is ghostwriting, priced as a retainer). Delivered as Word and PDF, with a plain text version for online forms and tracked changes when an existing draft is being edited. No facts invented: unreadable words and unresolved dates come back as questions. Not legal, financial, medical, or tax advice.
+
+## Occasions
+
 - Speeches for Occasions: from £100. Wedding speeches, eulogies, retirement toasts, and best man material, written from a conversation about the person and structured for speaking aloud, timed to the slot, with delivery notes.
 
 ## Pages
@@ -55,6 +58,16 @@ Base prices cover manuscripts up to 60,000 words; longer works add a per-1,000-w
 - [About](https://writeasrain.github.io/#about): who's doing the editing.
 - [Common questions](https://writeasrain.github.io/#faq): editing types compared, costs, turnaround, file formats, British vs American English, and the no-AI policy.
 - [Contact](https://writeasrain.github.io/#contact): enquiry form and email.
+
+## Overview pages
+
+Each one sums up a group of services in a few lines and links on to the audience-specific pages below. They're mainly where links from Instagram land.
+
+- [Novel editing](https://writeasrain.github.io/novel-editor.html): editing for novels in any genre. Links to the romance, crime and thriller, and fantasy and sci-fi pages, and to agent submissions, blurbs, and formatting. Other genres get the same three edits at the same prices. Copyediting from £350, proofreading from £250, developmental editing from £400, first 1,000 words edited free.
+- [Academic editing](https://writeasrain.github.io/academic-editing.html): journal language editing from £15 per 1,000 words, thesis proofreading from £250, and dissertation coaching at £50 a session for undergraduate and Masters students, who do all of the writing themselves.
+- [Applications and careers](https://writeasrain.github.io/applications-careers.html): personal statements edited and coached but never written for the applicant (from £100), CV rewrites (£75), and cover letters or supporting statements (£30). First look free.
+- [Business writing](https://writeasrain.github.io/business-writing.html): grant and tender bids from £300, executive LinkedIn ghostwriting from £300 a month, and documents and letters from £30, all at a fixed price agreed first.
+- [Speeches for occasions](https://writeasrain.github.io/speech-writing.html): wedding, retirement, and funeral speeches, written from a conversation about the person, from £100.
 
 ## Audience-specific pages
 

@@ -1495,6 +1495,12 @@ html:not(.js) .calc-stepper { display: none; }
   line-height: 1.35;
 }
 .niche-card:hover h3 { color: var(--accent); }
+
+/* A second set of cards further down the same section, on the overview pages
+   (novels, academic, and so on) that the Instagram links land on. */
+.hub-group { max-width: 900px; margin: 56px auto 0; text-align: center; font-size: 22px; }
+.hub-group + .services-intro { margin-top: 12px; }
+.hub-group + .niche-grid { margin-top: 24px; }
 .niche-card p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1913,6 +1919,8 @@ details[open] > .faq-a {
   color: var(--ink-faint);
 }
 .footer-col ul + .footer-heading { margin-top: 24px; }
+.footer-col .footer-heading a { color: inherit; }
+.footer-col .footer-heading a:hover { color: var(--accent); }
 
 .footer-col ul,
 .footer-contact {

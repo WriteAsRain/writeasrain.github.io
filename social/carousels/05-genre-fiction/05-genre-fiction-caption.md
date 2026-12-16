@@ -28,7 +28,7 @@ writeasrainuk@gmail.com
 
 ## Link
 
-`https://writeasrain.github.io/ig_genre_fiction` → `romance-editor.html`,
+`https://writeasrain.github.io/ig_genre_fiction` → `novel-editor.html`,
 campaign `genre_fiction`.
 
 ## Comments

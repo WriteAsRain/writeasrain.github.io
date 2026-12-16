@@ -29,7 +29,7 @@ writeasrainuk@gmail.com
 
 ## Link
 
-`https://writeasrain.github.io/ig_speeches` → `wedding-speech-writer.html`,
+`https://writeasrain.github.io/ig_speeches` → `speech-writing.html`,
 campaign `speeches`.
 
 ## Comments

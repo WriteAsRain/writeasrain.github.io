@@ -26,7 +26,7 @@ writeasrainuk@gmail.com
 
 ## Link
 
-`https://writeasrain.github.io/ig_cv` → `cv-writing-career-change.html`, campaign `cv`.
+`https://writeasrain.github.io/ig_cv` → `applications-careers.html`, campaign `cv`.
 
 ## Comments
 

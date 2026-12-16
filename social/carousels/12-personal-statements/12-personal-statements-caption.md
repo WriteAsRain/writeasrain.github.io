@@ -24,7 +24,7 @@ writeasrainuk@gmail.com
 
 ## Link
 
-`https://writeasrain.github.io/ig_statements` → `ucas-personal-statement.html`,
+`https://writeasrain.github.io/ig_statements` → `applications-careers.html`,
 campaign `statements`.
 
 ## Comments
