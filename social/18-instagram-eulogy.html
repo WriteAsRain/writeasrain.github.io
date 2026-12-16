@@ -211,12 +211,13 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 20px;
-    font-size: 20px;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
+    gap: 34px;
+    font-size: 25px;
+    font-weight: 500;
   }
-  .bar .dot { opacity: 0.5; }
+  .bar .link { display: flex; align-items: center; gap: 11px; white-space: nowrap; }
+  .bar .link svg { width: 28px; height: 28px; flex-shrink: 0; fill: none; stroke: currentColor;
+                    stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 </style>
 </head>
 <body>
@@ -237,12 +238,12 @@
 
     <div class="rule-short"></div>
 
-    <p class="body">A eulogy usually takes one phone call. You don't need anything written down first, or to know yet what you want to say.</p>
+    <p class="body">A eulogy usually takes one phone call or email. You don't need anything written down first, or to know yet what you want to say.</p>
 
     <ul class="points">
     <li>Short notice is normal, so say if it's Friday</li>
     <li>Paced and marked so you can get through it</li>
-    <li>Ring and ask first – the advice costs nothing</li>
+    <li>Talking it through first is free</li>
     </ul>
 
   </div>
@@ -252,9 +253,10 @@
 </div>
 
 <div class="bar">
-  <span>writeasrain.github.io</span>
-  <span class="dot">&middot;</span>
-  <span>writeasrainuk@gmail.com</span>
+  <span class="link"><svg viewBox="0 0 24 24" aria-hidden="true">+
+        <circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 5.6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.6-4-9s1.4-6.4 4-9Z"/> +</svg>writeasrain.github.io</span>
+  <span class="link"><svg viewBox="0 0 24 24" aria-hidden="true">+
+        <rect x="2.6" y="5" width="18.8" height="14" rx="1.8"/><path d="m3.4 6.2 7.4 5.6a2 2 0 0 0 2.4 0l7.4-5.6"/> +</svg>writeasrainuk@gmail.com</span>
 </div>
 
 <div class="grain"></div>

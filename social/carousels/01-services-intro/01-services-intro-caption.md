@@ -1,6 +1,6 @@
 # Repost caption for post 1, now a carousel
 
-Upload the six slides in this folder, in number order.
+Upload the seven slides in this folder, in number order.
 
 The single picture is the spare. If you'd rather post that, use
 `social/1-instagram-services-intro-v4.png`, which is portrait. The square v3 is the one that

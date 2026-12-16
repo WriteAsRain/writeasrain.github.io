@@ -30,12 +30,16 @@ POSTS = [
                            ("CV rewrite", "&pound;75"), ("CV and LinkedIn profile", "&pound;120")],
                  note="The first look at your draft is free, however rough it is."),
             dict(kind="text", head="If you need something written",
-                 contents=[("Documents and letters", "from &pound;30"), ("Speeches and eulogies", "from &pound;100"),
-                           ("Grants and bids", "from &pound;300"), ("LinkedIn posts", "from &pound;300 a month")],
+                 contents=[("Documents and letters", "from &pound;30"), ("Grants and bids", "from &pound;300"),
+                           ("LinkedIn posts", "from &pound;300 a month")],
                  note="Tell me what it's for, and I'll tell you what I think it needs before you pay me anything."),
+            dict(kind="text", head="If you've been asked to say a few words",
+                 contents=[("Wedding and best man speeches", "from &pound;100"), ("Retirement speeches", "from &pound;100"),
+                           ("Eulogies", "from &pound;100")],
+                 note="The stories have to come from you, so I'll get them onto a page you can stand up and read."),
         ],
         end=dict(head="You never pay to find out what you need",
-                 say="If it's editing, I'll do your first 1,000 words for free. If it's anything else, send me what you've got "
+                 say="If it's a proofread or a copyedit, I'll do your first 1,000 words for free. If it's anything else, send me what you've got "
                      "and I'll give you my honest opinion."),
     ),
     dict(

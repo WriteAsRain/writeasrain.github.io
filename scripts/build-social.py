@@ -269,12 +269,12 @@ POSTS = [
     dict(
         n=18, slug="eulogy", icon="wr-candle", group="Eulogies",
         headline="You talk about them.\nI write it",
-        body="A eulogy usually takes one phone call. You don't need anything written down "
+        body="A eulogy usually takes one phone call or email. You don't need anything written down "
              "first, or to know yet what you want to say.",
         points=[
             "Short notice is normal, so say if it's Friday",
             "Paced and marked so you can get through it",
-            "Ring and ask first – the advice costs nothing",
+            "Talking it through first is free",
         ],
         price="From &pound;100",
         dest="eulogy-writing.html",
@@ -517,12 +517,13 @@ TEMPLATE = """<!DOCTYPE html>
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 20px;
-    font-size: 20px;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
+    gap: 34px;
+    font-size: 25px;
+    font-weight: 500;
   }}
-  .bar .dot {{ opacity: 0.5; }}
+  .bar .link {{ display: flex; align-items: center; gap: 11px; white-space: nowrap; }}
+  .bar .link svg {{ width: 28px; height: 28px; flex-shrink: 0; fill: none; stroke: currentColor;
+                    stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }}
 </style>
 </head>
 <body>
@@ -555,9 +556,8 @@ TEMPLATE = """<!DOCTYPE html>
 </div>
 
 <div class="bar">
-  <span>writeasrain.github.io</span>
-  <span class="dot">&middot;</span>
-  <span>writeasrainuk@gmail.com</span>
+  <span class="link"><svg viewBox="{globe_vb}" aria-hidden="true">{globe}</svg>writeasrain.github.io</span>
+  <span class="link"><svg viewBox="{mail_vb}" aria-hidden="true">{mail}</svg>writeasrainuk@gmail.com</span>
 </div>
 
 <div class="grain"></div>
@@ -583,11 +583,13 @@ MEASURE_PROBE = """<script>window.addEventListener('load',function(){
 });</script>"""
 
 
-def build() -> list:
+def build(only=()) -> list:
     fonts = font_css()
     sprite = icons()
     written = []
     for post in POSTS:
+        if only and post["n"] not in only:
+            continue
         if post["icon"] not in sprite:
             raise SystemExit(f"post {post['n']}: no icon {post['icon']} in site.js")
         viewbox, paths = sprite[post["icon"]]
@@ -602,6 +604,8 @@ def build() -> list:
             body=post["body"],
             points=points,
             price=post["price"],
+            globe_vb=sprite["wr-globe"][0], globe=sprite["wr-globe"][1],
+            mail_vb=sprite["wr-envelope"][0], mail=sprite["wr-envelope"][1],
         )
         out = SOCIAL / f"{post['n']}-instagram-{post['slug']}.html"
         out.write_text(html, encoding="utf-8")
@@ -676,9 +680,10 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--render", action="store_true", help="also write PNGs")
     ap.add_argument("--measure", action="store_true", help="also check for overflow")
+    ap.add_argument("only", nargs="*", type=int, help="post numbers to build (default: all)")
     args = ap.parse_args()
 
-    paths = build()
+    paths = build(set(args.only))
     print(f"built {len(paths)} graphics")
 
     failures = 0
