@@ -74,7 +74,14 @@ CSS = """
     background: var(--accent); color: var(--cream); padding: 0 84px;
     display: flex; align-items: center; justify-content: space-between;
   }
-  .bar .name { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: 30px; }
+  /* The website and the email sit in the bar on every slide but the last, so
+     whichever slide someone stops on, they can see where to find me. */
+  .bar > * { flex-shrink: 0; }
+  .bar .links { display: flex; align-items: center; gap: 34px; }
+  .link { display: flex; align-items: center; gap: 11px; white-space: nowrap; }
+  .bar .link { font-size: 25px; font-weight: 500; }
+  .link svg { flex-shrink: 0; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+  .bar .link svg { width: 28px; height: 28px; stroke-width: 1.6; }
   .bar .go { display: flex; align-items: center; gap: 18px; font-size: 25px; font-weight: 500; }
   .arrow { width: 46px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
@@ -158,7 +165,9 @@ CSS = """
   .end h2 { font-size: 82px; line-height: 1.12; letter-spacing: -0.01em; }
   .end p { margin-top: 42px; font-size: 38px; line-height: 1.5; }
   .end .price { margin-top: 50px; padding-top: 44px; font-size: 34px; line-height: 1.5; font-weight: 600; border-top: 1px solid rgba(246, 236, 224, 0.35); }
-  .end .mail { font-size: 34px; font-weight: 500; }
+  .end .mail { display: grid; justify-items: start; gap: 18px; font-size: 34px; font-weight: 500; }
+  .end .link { gap: 16px; }
+  .end .link svg { width: 38px; height: 38px; stroke-width: 1.5; }
 """
 
 # Shrinks a cover headline until its longest line fits, then reports, for every
@@ -178,6 +187,10 @@ PROBE = """<script>window.addEventListener('load', function () { document.fonts.
     el.querySelectorAll('h1, h2, p, li, .panel, .side, .row, .contents div, .tag').forEach(function (x) {
       var q = x.getBoundingClientRect();
       if (q.right > r.right - 60 || q.left < r.left + 60 || x.scrollWidth > x.clientWidth + 2) { wide++; }
+    });
+    el.querySelectorAll('.bar').forEach(function (bar) {
+      var l = bar.querySelector('.links').getBoundingClientRect(), g = bar.querySelector('.go').getBoundingClientRect();
+      if (bar.scrollWidth > bar.clientWidth + 1 || l.right + 24 > g.left) { wide++; }
     });
     return [Math.round(b.top - t), Math.round(foot - b.bottom), wide];
   });
@@ -245,17 +258,21 @@ def page(post, sprite):
         main = (f'<svg class="icon" viewBox="{vb}">{paths}</svg><h1>{esc(c["head"])}</h1>'
                 f'<div class="short"></div><p class="sub">{c["sub"]}</p>')
         top = f'<div class="wordmark">Write as Rain</div><div class="eyebrow">{post["group"]}</div>'
+    def link(icon, text):
+        ivb, ipaths = sprite[icon]
+        return f'<span class="link"><svg viewBox="{ivb}" aria-hidden="true">{ipaths}</svg>{text}</span>'
+    links = link("wr-globe", "writeasrain.github.io") + link("wr-envelope", "writeasrainuk@gmail.com")
     out = [f'<section class="slide cover"><div class="frame"></div><div class="in">{top}<div class="main">{main}</div></div>'
-           f'<div class="bar"><span class="name">Write as Rain</span><span class="go">Swipe {ARROW}</span></div><div class="grain"></div></section>']
+           f'<div class="bar"><span class="links">{links}</span><span class="go">Swipe {ARROW}</span></div><div class="grain"></div></section>']
     for i, s in enumerate(slides, 2):
         out.append(f'<section class="slide inner"><div class="in"><div class="kicker">{s.get("kicker", post["kicker"])}</div>'
-                   f'<div class="block">{middle(s)}</div></div><div class="bar"><span class="name">Write as Rain</span>'
+                   f'<div class="block">{middle(s)}</div></div><div class="bar"><span class="links">{links}</span>'
                    f'<span class="go">{i} of {total} {ARROW}</span></div><div class="grain"></div></section>')
     e = post["end"]
     price = f'<div class="price">{esc(e["price"])}</div>' if e.get("price") else ""
     out.append(f'<section class="slide end"><div class="in"><svg class="logo" viewBox="0 0 148 164">{LOGO}</svg>'
                f'<div class="main"><h2>{esc(e["head"])}</h2><p>{e["say"]}</p>{price}</div>'
-               f'<div class="mail">writeasrainuk@gmail.com</div></div><div class="grain"></div></section>')
+               f'<div class="mail">{links}</div></div><div class="grain"></div></section>')
     return ("<!DOCTYPE html><html lang='en-GB'><head><meta charset='UTF-8'><title>x</title><style>"
             + social.font_css() + "</style><style>" + CSS + "</style></head><body>" + "".join(out) + PROBE + "</body></html>"), total
 
