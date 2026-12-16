@@ -1263,6 +1263,11 @@ footer {
   margin-top: 3px;
   line-height: 1.5;
 }
+/* Links from a price to the page about that service, on the prices page. */
+.price-row .price-what .price-links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 7px; font-size: 13.5px; }
+.price-row .price-what .price-links a { color: var(--accent); }
+.price-row .price-what .price-links a:hover { text-decoration: underline; }
+#everything .not-listed { margin-top: 36px; }
 .price-row .price-how-much {
   font-size: 15px;
   font-weight: 600;
