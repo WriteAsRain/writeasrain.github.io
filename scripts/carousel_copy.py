@@ -354,21 +354,24 @@ POSTS = [
                        ("Marked work", "Assessed people against outcomes"),
                        ("Dealt with parents", "Managed demanding stakeholders")],
                  cols="1fr 1.25fr",
-                 note="It's the same work, and it's all true. Only one version gets searched for."),
+                 note="Nothing on the right is made up. It's the same work, in the words a training manager would use, "
+                      "and those are the ones they'll search for."),
             dict(kind="text", head="Put a number on it",
                  pair=[("Before", "Responsible for managing a budget"),
                        ("After", "Managed a &pound;1.2m budget")],
-                 note="If you don't know the exact figure, a rough one's fine."),
-            dict(kind="text", head="Explain the change at the top",
-                 say=["Say what you're moving into, what you're bringing with you, and why it makes sense. Three or four lines will do.",
-                      "If you don't, whoever's reading it has to work it out, and they've got a pile of these."]),
+                 note="I'd rather have a rough number than no number at all, and you can always put \"about\"."),
+            dict(kind="text", head="Say why you're changing",
+                 say=["I'd put three or four lines right at the top that say what you want to do next, and why the job "
+                      "you've been doing is a decent start on it.",
+                      "Otherwise the person reading it has to work that out for themselves, and they've probably got "
+                      "a pile of these to get through."]),
             dict(kind="text", head="And the cover letter's first line",
                  pair=[("Before", "I am writing to apply for the position of Operations Manager as advertised on Indeed."),
                        ("After", "You're opening a third site in October, and in my experience that's about when everybody finds out "
                                  "the processes only worked for two.")]),
         ],
         end=dict(head="What's holding yours back?",
-                 say="Send me your CV and I'll tell you what I'd change first. I don't charge for looking.",
+                 say="Send me your CV, and I'll have a look and tell you the first thing I'd change. I don't charge for that bit.",
                  price="Cover letter &pound;30\nCV &pound;75\nCV and LinkedIn &pound;120"),
     ),
     dict(
