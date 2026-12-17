@@ -2,10 +2,15 @@
 
 Instagram assets, numbered by post.
 
-**Everything you need to post is in `carousels/`, one folder per post.** Each folder
+**Everything you need to post is in `carousels-v2/`, one folder per post.** Each folder
 holds the slides and a `-caption.md` with the caption, the link comment, and the
 hashtags. Posts 1 to 17 are carousels. Post 18 is a single picture, and its folder
 holds a copy of it (`18-eulogy.png`).
+
+`carousels/` is the first version of the carousels, kept as it was. Its inner slides
+had no icons or boxes and its footer wasn't in capitals, so `carousels-v2/` brought
+those back from the single pictures. Nothing rebuilds `carousels/` any more, and its
+captions moved to `carousels-v2/`.
 
 The `.html` and `.png` files loose in this folder are the single pictures each post
 started as. Posts 1 to 17 only keep them as spares, and post 18's is the one its copy
@@ -102,7 +107,7 @@ python scripts/build-carousels.py 2 14    # just posts 2 and 14
 
 The words on the slides live in
 [scripts/carousel_copy.py](../scripts/carousel_copy.py). The slides land in
-`carousels/<post>/`, and nothing is written for a post if any of its text runs out of
+`carousels-v2/<post>/`, and nothing is written for a post if any of its text runs out of
 room. Fonts, icons, and colours are read from `build-social.py`, so the carousels and
 the single pictures always match.
 

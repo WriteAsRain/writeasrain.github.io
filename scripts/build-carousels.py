@@ -12,7 +12,7 @@ Usage, from the repository root:
     python scripts/build-carousels.py             # build and check every carousel
     python scripts/build-carousels.py 2 14        # just posts 2 and 14
 
-Slides land in social/carousels/<post>/ as <post>-1.jpg, <post>-2.jpg, and so on,
+Slides land in social/carousels-v2/<post>/ as <post>-1.jpg, <post>-2.jpg, and so on,
 which is the order to upload them in. The HTML is thrown away afterwards: with the
 fonts embedded it would be 260KB a slide, and it can always be rebuilt from here.
 
@@ -30,7 +30,9 @@ import tempfile
 from PIL import Image
 
 HERE = pathlib.Path(__file__).resolve().parent
-OUT = HERE.parent / "social" / "carousels"
+# carousels/ holds the first version, which had no icons or boxes on the inner
+# slides and a sentence-case footer. It's kept as it was, and isn't rebuilt.
+OUT = HERE.parent / "social" / "carousels-v2"
 W, H, BAR = 1080, 1350, 92
 
 
@@ -77,13 +79,19 @@ CSS = """
   /* The website and the email sit in the bar on every slide but the last, so
      whichever slide someone stops on, they can see where to find me. */
   .bar > * { flex-shrink: 0; }
+  /* The same capitals and spacing as the bar on the single graphics. */
+  .bar { font-size: 20px; letter-spacing: 0.13em; text-transform: uppercase; justify-content: center; }
   .bar .links { display: flex; align-items: center; gap: 34px; }
-  .link { display: flex; align-items: center; gap: 11px; white-space: nowrap; }
-  .bar .link { font-size: 25px; font-weight: 500; }
+  .link { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
   .link svg { flex-shrink: 0; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
-  .bar .link svg { width: 28px; height: 28px; stroke-width: 1.6; }
-  .bar .go { display: flex; align-items: center; gap: 18px; font-size: 25px; font-weight: 500; }
-  .arrow { width: 46px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .bar .link svg { width: 23px; height: 23px; stroke-width: 1.5; }
+  /* The slide count sits up by the label at the top, so the bar can be just the
+     two links, centred, as it is on the single graphics. */
+  .top { display: flex; justify-content: space-between; align-items: center; }
+  .count, .swipe { display: flex; align-items: center; gap: 14px; font-size: 20px; font-weight: 600;
+                   letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
+  .cover .swipe { margin-top: 26px; }
+  .arrow { width: 38px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
   /* Chrome drops the joined letters (fi, ff, fl) whenever letter-spacing isn't
      zero, and the headings below are all tightened a touch. In Playfair that
@@ -113,8 +121,10 @@ CSS = """
   .inner .in { position: absolute; inset: 0 84px 92px; padding: 84px 0 76px; display: flex; flex-direction: column; }
   .kicker { font-size: 20px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-faint); }
   .block { margin: auto 0; }
+  .inner .mark { display: block; width: 66px; height: 66px; margin-bottom: 34px; color: var(--accent); fill: none;
+                 stroke: currentColor; stroke-width: 1.15; stroke-linecap: round; stroke-linejoin: round; opacity: 0.9; }
   .inner h2 { font-size: 72px; line-height: 1.14; letter-spacing: -0.01em; }
-  .inner .num { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 190px; line-height: 0.9; color: var(--accent); margin-bottom: 40px; font-feature-settings: "lnum" 1; }
+  .inner .num { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 160px; line-height: 0.9; color: var(--accent); margin-bottom: 34px; font-feature-settings: "lnum" 1; }
   .inner p.say { font-size: 42px; line-height: 1.48; color: var(--ink-soft); margin-top: 38px; }
   .inner p.say + p.say { margin-top: 26px; }
 
@@ -138,24 +148,26 @@ CSS = """
   .side.after .tag { color: var(--accent); }
   .side.after p { color: var(--ink); }
 
-  .rows { margin-top: 42px; border-top: 1px solid var(--rule); }
-  .rows .row { display: grid; gap: 32px; padding: 27px 0; border-bottom: 1px solid var(--rule); font-size: 36px; line-height: 1.36; align-items: baseline; }
+  .rows { margin-top: 42px; background: var(--bg-alt); border: 1px solid var(--rule); border-radius: 3px; padding: 6px 40px; }
+  .rows .row { display: grid; gap: 32px; padding: 26px 0; border-top: 1px solid var(--rule); font-size: 35px; line-height: 1.36; align-items: baseline; }
+  .rows .row:first-child { border-top: none; }
   .rows .row b { font-weight: 600; }
   .rows .row span { color: var(--ink-soft); }
-  .rows .head { padding: 0 0 16px; font-size: 26px; font-weight: 600; color: var(--ink-faint); border-top: none; }
-  .rows.headed { border-top: none; }
+  .rows .head { padding: 22px 0 16px; font-size: 26px; font-weight: 600; color: var(--ink-faint); }
   .rows .miss { color: var(--accent); font-weight: 600; }
 
   /* Post 1's price lists are set like the contents page of a book. */
-  .contents { margin-top: 48px; display: grid; gap: 30px; }
-  .contents div { display: flex; align-items: baseline; font-size: 37px; line-height: 1.3; }
+  .contents { margin-top: 48px; display: grid; gap: 30px; background: var(--bg-alt); border: 1px solid var(--rule); border-radius: 3px; padding: 38px 40px; }
+  .contents div { display: flex; align-items: baseline; font-size: 35px; line-height: 1.3; }
   .contents i { flex: 1; margin: 0 14px; border-bottom: 3px dotted #b9a88f; transform: translateY(-7px); }
   .contents b { font-weight: 600; color: var(--accent); white-space: nowrap; }
 
-  .points { margin-top: 42px; list-style: none; border-top: 1px solid var(--rule); }
-  .points li { padding: 28px 0; border-bottom: 1px solid var(--rule); font-size: 39px; line-height: 1.38; }
-  .points li small { display: block; margin-top: 6px; font-size: 33px; line-height: 1.42; color: var(--ink-soft); }
-  .points.cut li > span { text-decoration: line-through; text-decoration-color: var(--accent); text-decoration-thickness: 3px; }
+  .points { margin-top: 42px; list-style: none; background: var(--bg-alt); border: 1px solid var(--rule); border-radius: 3px; padding: 6px 40px; }
+  .points li { display: flex; align-items: baseline; gap: 20px; padding: 26px 0; border-top: 1px solid var(--rule); font-size: 37px; line-height: 1.38; }
+  .points li:first-child { border-top: none; }
+  .points li::before { content: ""; flex: 0 0 auto; width: 30px; height: 2px; background: var(--accent); transform: translateY(-12px); }
+  .points li small { display: block; margin-top: 6px; font-size: 31px; line-height: 1.42; color: var(--ink-soft); }
+  .points.cut li .t > span { text-decoration: line-through; text-decoration-color: var(--accent); text-decoration-thickness: 3px; }
 
   /* --- The last slide --- */
   .end { background: var(--accent); color: var(--cream); text-align: center; }
@@ -165,9 +177,9 @@ CSS = """
   .end h2 { font-size: 82px; line-height: 1.12; letter-spacing: -0.01em; }
   .end p { margin-top: 42px; font-size: 38px; line-height: 1.5; }
   .end .price { margin-top: 50px; padding-top: 44px; font-size: 34px; line-height: 1.5; font-weight: 600; border-top: 1px solid rgba(246, 236, 224, 0.35); }
-  .end .mail { display: grid; justify-items: start; gap: 18px; font-size: 34px; font-weight: 500; }
+  .end .mail { display: grid; justify-items: start; gap: 20px; font-size: 25px; letter-spacing: 0.13em; text-transform: uppercase; }
   .end .link { gap: 16px; }
-  .end .link svg { width: 38px; height: 38px; stroke-width: 1.5; }
+  .end .link svg { width: 30px; height: 30px; stroke-width: 1.5; }
 """
 
 # Shrinks a cover headline until its longest line fits, then reports, for every
@@ -189,8 +201,11 @@ PROBE = """<script>window.addEventListener('load', function () { document.fonts.
       if (q.right > r.right - 60 || q.left < r.left + 60 || x.scrollWidth > x.clientWidth + 2) { wide++; }
     });
     el.querySelectorAll('.bar').forEach(function (bar) {
-      var l = bar.querySelector('.links').getBoundingClientRect(), g = bar.querySelector('.go').getBoundingClientRect();
-      if (bar.scrollWidth > bar.clientWidth + 1 || l.right + 24 > g.left) { wide++; }
+      if (bar.scrollWidth > bar.clientWidth + 1) { wide++; }
+    });
+    el.querySelectorAll('.top').forEach(function (t) {
+      var k = t.querySelector('.kicker').getBoundingClientRect(), c = t.querySelector('.count').getBoundingClientRect();
+      if (k.right + 24 > c.left) { wide++; }
     });
     return [Math.round(b.top - t), Math.round(foot - b.bottom), wide];
   });
@@ -239,7 +254,7 @@ def middle(slide):
         items = []
         for p in slide["points"]:
             a, b = p if isinstance(p, tuple) else (p, "")
-            items.append(f"<li><span>{a}</span>" + (f"<small>{b}</small>" if b else "") + "</li>")
+            items.append(f'<li><div class="t"><span>{a}</span>' + (f"<small>{b}</small>" if b else "") + "</div></li>")
         bits.append(f'<ul class="points{cut}">' + "".join(items) + "</ul>")
     if "note" in slide:
         bits.append(f'<p class="note">{slide["note"]}</p>')
@@ -258,16 +273,22 @@ def page(post, sprite):
         main = (f'<svg class="icon" viewBox="{vb}">{paths}</svg><h1>{esc(c["head"])}</h1>'
                 f'<div class="short"></div><p class="sub">{c["sub"]}</p>')
         top = f'<div class="wordmark">Write as Rain</div><div class="eyebrow">{post["group"]}</div>'
+    def mark(icon):
+        # A slide can name its own icon; post 1 does, one per part of the site.
+        ivb, ipaths = sprite[icon]
+        return f'<svg class="mark" viewBox="{ivb}" aria-hidden="true">{ipaths}</svg>'
     def link(icon, text):
         ivb, ipaths = sprite[icon]
         return f'<span class="link"><svg viewBox="{ivb}" aria-hidden="true">{ipaths}</svg>{text}</span>'
     links = link("wr-globe", "writeasrain.github.io") + link("wr-envelope", "writeasrainuk@gmail.com")
-    out = [f'<section class="slide cover"><div class="frame"></div><div class="in">{top}<div class="main">{main}</div></div>'
-           f'<div class="bar"><span class="links">{links}</span><span class="go">Swipe {ARROW}</span></div><div class="grain"></div></section>']
+    out = [f'<section class="slide cover"><div class="frame"></div><div class="in">{top}<div class="main">{main}</div>'
+           f'<div class="swipe">Swipe {ARROW}</div></div>'
+           f'<div class="bar"><span class="links">{links}</span></div><div class="grain"></div></section>']
     for i, s in enumerate(slides, 2):
-        out.append(f'<section class="slide inner"><div class="in"><div class="kicker">{s.get("kicker", post["kicker"])}</div>'
-                   f'<div class="block">{middle(s)}</div></div><div class="bar"><span class="links">{links}</span>'
-                   f'<span class="go">{i} of {total} {ARROW}</span></div><div class="grain"></div></section>')
+        out.append(f'<section class="slide inner"><div class="in"><div class="top"><div class="kicker">{s.get("kicker", post["kicker"])}</div>'
+                   f'<div class="count">{i} of {total} {ARROW}</div></div>'
+                   f'<div class="block">{mark(s.get("icon", post["icon"]))}{middle(s)}</div></div><div class="bar"><span class="links">{links}</span>'
+                   f'</div><div class="grain"></div></section>')
     e = post["end"]
     price = f'<div class="price">{esc(e["price"])}</div>' if e.get("price") else ""
     out.append(f'<section class="slide end"><div class="in"><svg class="logo" viewBox="0 0 148 164">{LOGO}</svg>'
