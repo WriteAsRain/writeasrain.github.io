@@ -39,7 +39,7 @@ under the post.
 ```
 https://writeasrain.github.io/ig_services_intro or link in bio!
 
-writeasrainuk@gmail.com
+Alternatively, please feel free to DM me or email writeasrainuk@gmail.com
 ```
 
 ### Second comment

@@ -153,13 +153,13 @@ what trips it.
 - **Links**: never in the caption. The tracked `/ig_…` path goes in a comment of
   its own, posted first and pinned, and the hashtags follow as a second comment.
   That's how posts 1 to 3 went out, and it keeps the link at the top under the
-  post rather than buried in a block of tags. The email goes on the line under
-  the link, and only there, so the caption itself has neither:
+  post rather than buried in a block of tags. The email goes after a blank line
+  under the link, and only there, so the caption itself has neither:
 
   ```
   https://writeasrain.github.io/ig_thesis or link in bio!
 
-  writeasrainuk@gmail.com
+  Alternatively, please feel free to DM me or email writeasrainuk@gmail.com
   ```
 
   ```

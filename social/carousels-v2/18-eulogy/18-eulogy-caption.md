@@ -47,7 +47,7 @@ It's the only difference and it is deliberate: see the notes.
 ```
 https://writeasrain.github.io/ig_eulogy or link in bio
 
-writeasrainuk@gmail.com
+Alternatively, please feel free to DM me or email writeasrainuk@gmail.com
 ```
 
 ### Second comment
