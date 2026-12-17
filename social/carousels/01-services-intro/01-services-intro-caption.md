@@ -40,6 +40,7 @@ under the post.
 
 ```
 https://writeasrain.github.io/ig_services_intro or link in bio!
+writeasrainuk@gmail.com
 ```
 
 ### Second comment
