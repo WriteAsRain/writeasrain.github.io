@@ -17,8 +17,6 @@ You don't get a rushed version just because it's free, either. It's what you'd g
 There are a couple of lovely testimonials on my website. They're real, but you've only got my word for that, and I think your own first chapter's a much better test. You know exactly what it looked like before I got hold of it, so you can put the two side by side, and I'd be surprised if it took you more than ten minutes to decide whether you like what I've done.
 
 It's a bit harder with a CV, or a speech, or a funding bid, or a personal statement that you haven't started yet, because I can't edit 1,000 words that aren't there. So send me whatever you've got, even if it's only some notes on your phone, and I'll tell you what I think it needs and whether I'm the right person to do it. Sometimes I'm not, and you'll hear that too.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

@@ -20,8 +20,6 @@ So I'd rewrite it around the job you're going for, with the things you achieved 
 You can have the CV by itself, or I can do your LinkedIn at the same time so that the two of them agree with each other. I write cover letters and NHS supporting statements as well, and those cost less if you're having the CV done.
 
 If you'd like to know what's holding yours back, let me have a look at it. That's free, and I won't just tell you to make it "more dynamic".
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

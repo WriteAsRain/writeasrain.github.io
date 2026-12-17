@@ -16,8 +16,6 @@ I know it feels as though it should be, after all that. The trouble is that I've
 I should explain that I do two different jobs here, since it's easy to ask for the wrong one. If you've written it already then I'm your editor, and it costs the same as editing any other book. If you haven't written it, and you'd like to just tell it to me, then I'm your ghostwriter, and that's a lot more because I've got hours of you to listen to and then a whole book to write. Some of those do get published. Mostly, though, they're printed for the family, and I expect they get read a lot more often than anything on the bestseller list.
 
 You might be worrying about what you can say when half the people in it are still alive. I'm not a solicitor, so I can't give you legal advice, but I can show you which parts a publisher's lawyer would stop at and how you might get round them, and it's usually less frightening than you'd think.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

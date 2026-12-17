@@ -18,8 +18,6 @@ I'd open with something small that happened to you. It might be an afternoon on 
 I'm happy to edit your draft and talk you through the rest of it. I'm afraid I won't write it for you, and I'd still say no if it was your mum who rang me up. If you get an interview they can ask you about any line they like, and I'd hate you to be sitting there trying to remember what I'd meant by it.
 
 It doesn't have to be for UCAS, either, because I help with Oxbridge, medicine and dentistry, postgraduate, and US college essays as well. The first look's free, and I might just tell you that it's fine and you should leave the poor thing alone.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

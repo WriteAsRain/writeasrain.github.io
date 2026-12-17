@@ -18,8 +18,6 @@ It might also be that the EPUB was never valid to begin with, and I'm sorry to s
 I'll give you the source files whatever happens. You're not renting your own book back off me, so if you spot a typo in two years' time you can fix it yourself, or send it back and I'll do it.
 
 And if you've got one of those emails sitting there now, send it to me with the file, and I'll tell you for free what I think they're on about. I'd be delighted if it took you five minutes and you didn't need me at all.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

@@ -23,8 +23,6 @@ I time it to fit your slot, and I scribble notes in the margin for you, mostly a
 It might be for the best man, the groom, the father of the bride, or the maid of honour, and I do retirements as well, if somebody's finally escaping.
 
 You might feel a bit embarrassed about asking, and I wish you wouldn't. I'd guess that plenty of the good ones you've heard had some help. You can chair meetings all day long and it still doesn't get you ready for standing up in front of everybody you've ever met while somebody's nan films it.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

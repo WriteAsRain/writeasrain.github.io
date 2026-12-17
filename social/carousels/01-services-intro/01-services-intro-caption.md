@@ -20,8 +20,6 @@ Then there's everything that isn't a book. Your paper's come back from a journal
 You can find out what I'm like before you pay me anything. I'll edit your first 1,000 words for free, or if it isn't that sort of job, send it over and I'll tell you what I'd do with it. Sometimes that's not very much.
 
 It's only me here, so I'll be the one who writes back to you, and if something's still bugging you six weeks after I've finished then you'll get me again. We'd agree the price at the start and it won't go up. When I'm editing, all my changes are tracked, so you can go through afterwards and reject every single thing I did (not that you'll want to!).
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

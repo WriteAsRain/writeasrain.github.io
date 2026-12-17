@@ -18,8 +18,6 @@ I edit papers for researchers who've got English as a second language, up to the
 I'll also get your citations into one style all the way through, and I'll format the paper to the journal's author guidelines, which seem to be different everywhere for no very good reason. And if you've got to write back to the reviewers, I can help you with that letter. It's hard enough to write one of those politely in your first language.
 
 It's priced per 1,000 words, and I'll edit 1,000 of them for free before you decide. Then you can see exactly what I'd change, and you won't have had to hand over the whole paper to find out.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

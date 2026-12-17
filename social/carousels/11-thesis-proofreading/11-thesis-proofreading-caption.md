@@ -18,8 +18,6 @@ So send me the policy, or tell me where you're studying if you can't find it and
 I track every change I make and you keep the file. I hope nobody ever asks you about it, but if they do, you can just send them that.
 
 If you're still stuck on the writing then it's coaching you want, and I do that as a separate thing, by the session. We'd talk through your structure, your argument, and your planning, and I'd give you my opinion on all of it, and then I'm afraid you'd have to go away and write it yourself.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

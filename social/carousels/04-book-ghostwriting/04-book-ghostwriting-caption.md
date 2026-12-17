@@ -18,8 +18,6 @@ You could always let me do that part. We'd sit and talk, and I'd record it, and 
 I know it's a lot to agree to, so you don't agree to all of it. I'd interview you once and then write you a chapter plan and a real chapter, and you can take that away and decide if you like the sound of yourself. If you carry on, whatever you paid for it comes off the total. The price of the rest depends on how long the book is, and you'd pay it in four stages.
 
 It's your book when it's finished, too. The manuscript's yours, and so is the copyright, and I don't take any royalties or any rights. I only get a credit if you'd like me to have one, and if you'd rather nobody knew that you didn't type it yourself, I promise I won't be the one who tells them.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

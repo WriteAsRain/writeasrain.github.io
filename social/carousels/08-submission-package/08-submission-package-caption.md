@@ -18,8 +18,6 @@ I think you can work it out, up to a point, because they go wrong in different w
 Once in a while it's the book. I could polish the other three all day and it wouldn't help, so if that's what I think then you'll hear it from me. I know you won't thank me for it straight away, but it's a lot cheaper than another forty.
 
 If you'd like a hand with it, I'll write you a query letter (UK or US, because they do it differently), and a one-page synopsis, and I'll give you my honest notes on your opening chapter.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

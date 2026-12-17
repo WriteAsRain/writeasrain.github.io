@@ -20,8 +20,6 @@ I'll turn it into four posts a month for you, or eight, or four and an email new
 You'll see every one of them before anybody else does, and if you don't approve it then it doesn't go out. I leave the posting to you, so I won't ever need your password. I also won't tell anybody that I wrote them. You won't find my name at the bottom or yours in a portfolio, and as far as the rest of LinkedIn's concerned I don't exist.
 
 I'll do the first one for free, before you've signed up for anything, because I'd rather we both found out early if it doesn't sound like you.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

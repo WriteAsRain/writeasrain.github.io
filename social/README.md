@@ -149,7 +149,7 @@ what trips it.
   its own, posted first and pinned, and the hashtags follow as a second comment.
   That's how posts 1 to 3 went out, and it keeps the link at the top under the
   post rather than buried in a block of tags. The email goes on the line under
-  the link, even though it's at the end of the caption as well:
+  the link, and only there, so the caption itself has neither:
 
   ```
   https://writeasrain.github.io/ig_thesis or link in bio!

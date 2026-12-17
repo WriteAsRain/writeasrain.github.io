@@ -22,8 +22,6 @@ With crime and thrillers I keep a timeline of the clues, and what the reader kno
 For fantasy and sci-fi I make a glossary out of your own words, and after that your spellings are the ones I check everything against, however many apostrophes there are. I know these tend to be long, so the rate per 1,000 words is up on my website where you can see it.
 
 Whichever one you write, send me your first 1,000 words and I'll edit them for free, and you can see if I've understood what you're up to.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

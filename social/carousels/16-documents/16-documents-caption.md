@@ -18,8 +18,6 @@ I don't think people know who to ask about this sort of thing. If your boiler br
 Send me what you've got, and I really do mean what you've got. You can take a photo of your handwriting and I'll squint at it, and I don't mind listening to a voice note with the kettle going. If it's a draft that you've rewritten six times and gone off completely then that's even better, because it costs less when I'm only putting it straight. You'll have it back in Word and as a PDF, and if it's a big one I'll tell you the price of the whole thing before I start.
 
 I might say you don't need me, by the way. I'm not going to charge you for filling in a form that anybody could fill in. And if it's a letter for a job you're after, ask me for a cover letter, because somebody's going to be marking that one and I'd write it differently.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

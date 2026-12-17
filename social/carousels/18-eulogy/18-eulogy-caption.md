@@ -26,8 +26,6 @@ Once I've written it I'll go back through it and mark the places where you might
 If the funeral's on Friday, please just tell me that it's on Friday. It's nearly always short notice and you won't be putting me out.
 
 And you might find that talking about them was all you needed, and you'd like to write it yourself. I'd be glad if you did, and I wouldn't charge you for the conversation.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

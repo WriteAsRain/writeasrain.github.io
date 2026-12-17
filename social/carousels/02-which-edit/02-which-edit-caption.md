@@ -23,8 +23,6 @@ Proofreading comes last, when you've finished changing things. By then I'm check
 If you're still rewriting it and you ask me for a proofread, I'll try to talk you out of it. I'd only be correcting sentences that you're going to throw away.
 
 And if you've read all that and you're still not sure, send me your first 1,000 words and tell me where you've got to. I'll edit them for nothing, so you can see what an edit looks like, and I'll say which of the three I'd go for, even if the answer's "none of them yet".
-
-writeasrainuk@gmail.com
 ```
 
 ## Link

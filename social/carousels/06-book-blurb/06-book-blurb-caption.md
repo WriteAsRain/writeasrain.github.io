@@ -18,8 +18,6 @@ What usually happens is that you explain the plot. It's a perfectly sensible thi
 When I write one you get the blurb for the back cover, the longer description for Amazon with the formatting done properly, a hook line, and an author bio, and there are two rounds of changes in case I've got something wrong. It's less if I'm already editing the book, and it's less for each of the others if there's a series.
 
 You might only want to know what's the matter with the one you've got. That's fine, send it over and I'll tell you, and I won't charge you for it.
-
-writeasrainuk@gmail.com
 ```
 
 ## Link
