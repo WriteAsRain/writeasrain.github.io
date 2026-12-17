@@ -1200,6 +1200,28 @@ footer {
 .callout p:last-child { margin-bottom: 0; }
 .callout strong { font-weight: 600; }
 
+/* A worked example set apart from the prose around it, so the reader can see
+   where the example starts and stops. Used for the two write-ups on the
+   medicine page. */
+.writeup {
+  background: var(--bg-alt);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: 20px 24px 22px;
+  margin: 22px 0;
+}
+.section-alt .writeup { background: var(--bg); }
+.prose .writeup p { color: var(--ink); margin-bottom: 0; }
+.prose .writeup .writeup-label {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.writeup + p { margin-top: 26px; }
+
 .quiet-note {
   border-left: 2px solid var(--rule);
   padding: 4px 0 4px 18px;
