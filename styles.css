@@ -654,6 +654,17 @@ html:not(.js) .testimonial-dots { display: none; }
 
 .service-item summary:hover .service-name { color: var(--accent); }
 
+/* What a service comes with, readable while its row is still closed. */
+.service-name small {
+  display: block;
+  margin-top: 2px;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: normal;
+  color: var(--ink-soft);
+}
+
 .service-price {
   font-family: 'Lora', Georgia, serif;
   font-size: 11px;
