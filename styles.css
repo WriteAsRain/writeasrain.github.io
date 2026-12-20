@@ -502,6 +502,8 @@ section { padding: 96px 0; }
 /* The worked example under a price panel. Was inline on eleven pages, at 26px
    on ten of them and 30px on the eleventh. */
 .price-panel + .services-order { margin-top: 26px; }
+/* The "if it isn't on here" line closing the services list on the home page. */
+.service-group + .services-order { margin-top: 26px; }
 /* The 12px above is sized for a .services-order following it. Where the intro
    introduces the grid directly, it carries the whole gap itself. */
 .services-intro + .niche-grid { margin-top: 44px; }
